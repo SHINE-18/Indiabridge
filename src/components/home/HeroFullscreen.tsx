@@ -6,7 +6,7 @@ export function HeroFullscreen() {
   return (
     <section className="sticky top-0 left-0 w-full h-[75dvh] [@media(min-width:810px)]:h-[100dvh] flex flex-col justify-between bg-[#0b1419] z-[1] overflow-hidden animate-hero-curtain">
       {/* Background Media */}
-      <div className="absolute inset-0 z-[1] overflow-hidden">
+      <div className="absolute inset-0 z-[1] overflow-hidden bg-[#a9cbed]">
         <img
           src="/images/hero-curved-facade.jpg"
           alt="Indiabridge Capital Partners Architecture"
@@ -15,8 +15,9 @@ export function HeroFullscreen() {
           loading="eager"
           decoding="async"
           fetchPriority="high"
-          className="w-full h-full object-cover object-top"
+          className="w-full h-full object-cover object-top translate-y-[12%] [@media(min-width:810px)]:translate-y-0"
         />
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-[25%] bg-gradient-to-b from-[#a9cbed] via-[#a9cbed]/90 to-transparent [@media(min-width:810px)]:hidden" />
         {/* Dark Gradient Overlay around bottom */}
         <div
           className="pointer-events-none absolute inset-x-0 bottom-0 h-[65%] bg-gradient-to-t from-black/80 via-black/40 to-transparent"
@@ -40,7 +41,7 @@ export function HeroFullscreen() {
         {/* Top Headline - Emerges smoothly from the middle/sky */}
         <div className="pt-[21dvh] [@media(min-width:810px)]:pt-32 lg:pt-36 w-full flex justify-center animate-hero-headline">
           <h1
-            className="text-white font-medium text-center uppercase whitespace-nowrap select-none text-[clamp(1.25rem,6vw,105px)] [@media(min-width:810px)]:text-[clamp(1.25rem,5.6vw,105px)] tracking-[-0.035em] sm:tracking-[-0.04em] leading-none [backface-visibility:hidden]"
+            className="text-white font-semibold [text-shadow:0_1px_8px_rgba(0,0,0,0.5)] [@media(min-width:810px)]:font-medium [@media(min-width:810px)]:[text-shadow:none] text-center uppercase whitespace-nowrap select-none text-[clamp(1.25rem,6vw,105px)] [@media(min-width:810px)]:text-[clamp(1.25rem,5.6vw,105px)] tracking-[-0.035em] sm:tracking-[-0.04em] leading-none [backface-visibility:hidden]"
             style={{
               fontFamily: 'var(--font-inter), sans-serif',
               fontFeatureSettings: "'cv05' on, 'cv11' on",
