@@ -9,6 +9,9 @@ const config: Config = {
   darkMode: 'class',
   theme: {
     extend: {
+      spacing: {
+        page: 'var(--page-gutter)',
+      },
       colors: {
         surface: {
           primary: '#ffffff',
@@ -54,6 +57,7 @@ const config: Config = {
         'framer-ultrawide': { min: '2560px' },
       },
       maxWidth: {
+        'page-frame': 'calc(1600px + 2 * var(--page-gutter))',
         'container-max': '1920px',
         'container-content': '1700px',
         'container-narrow': '980px',

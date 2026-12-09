@@ -25,7 +25,8 @@ export function Navbar() {
 
     const measureThreshold = () => {
       const hero = document.querySelector('section');
-      threshold = hero ? Math.max(hero.offsetHeight - 60, 400) : 500;
+      const headerHeight = document.getElementById('siteHeader')?.offsetHeight ?? 64;
+      threshold = hero ? Math.max(hero.offsetHeight - headerHeight, 400) : 500;
     };
     measureThreshold();
     window.addEventListener('resize', measureThreshold, { passive: true });
@@ -84,7 +85,7 @@ export function Navbar() {
         }`}
         id="siteHeader"
       >
-        <div className="w-full max-w-[1700px] mx-auto px-5 sm:px-8 md:px-12 flex items-center justify-between">
+        <div className="w-full max-w-page-frame mx-auto px-page min-h-[64px] [@media(min-width:810px)]:min-h-[72px] flex items-center justify-between">
           <Link
             href="/"
             onClick={(e) => {
@@ -106,7 +107,7 @@ export function Navbar() {
           {/* Right Action: Menu Trigger Button */}
           <div className="flex items-center gap-3">
             <button
-              className={`inline-flex items-center gap-2 text-[18px] sm:text-[20px] font-normal tracking-wide transition-all duration-200 cursor-pointer bg-transparent border-none p-1 ${
+              className={`inline-flex items-center min-h-[44px] gap-2 text-[18px] sm:text-[20px] font-normal tracking-wide transition-all duration-200 cursor-pointer bg-transparent border-none p-1 ${
                 useDarkElements
                   ? 'text-[#111112] hover:opacity-70'
                   : 'text-white hover:opacity-75'

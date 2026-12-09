@@ -80,8 +80,8 @@ export default function HomePage() {
           <ServicesSection />
           <AdvantageSection />
           <EngagementSection />
-          <WhyIndiaSection />
           <TestimonialSection />
+          <WhyIndiaSection />
           <FAQSection />
           <BlogPreview />
           <ReachOutSection />

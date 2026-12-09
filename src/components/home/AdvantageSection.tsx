@@ -5,7 +5,7 @@ export function AdvantageSection() {
     <section className="relative pt-[110px] pb-10 md:pb-16 bg-white border-b border-black/45 overflow-hidden" id="advantage">
       {/* ================= BACKGROUND VERTICAL HAIRLINE DIVIDERS ================= */}
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none z-0">
-        <div className="w-full h-full max-w-[1700px] mx-auto px-4 sm:px-6 md:px-8">
+        <div className="w-full h-full max-w-page-frame mx-auto px-page">
           <div className="w-full h-full grid grid-cols-1 md:grid-cols-3">
             <div className="border-r-0 md:border-r border-black/10 h-full" />
             <div className="border-r-0 md:border-r border-black/10 h-full" />
@@ -14,7 +14,7 @@ export function AdvantageSection() {
         </div>
       </div>
 
-      <div className="w-full max-w-[1700px] mx-auto px-4 sm:px-6 md:px-8 relative">
+      <div className="w-full max-w-page-frame mx-auto px-page relative">
         {/* Architectural Wireframe Sketch Background */}
         <div
           aria-hidden="true"
@@ -34,18 +34,18 @@ export function AdvantageSection() {
           {/* Header Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 items-start mb-12 reveal-on-scroll">
             <div className="md:col-span-1">
-              <div className="inline-flex items-center text-[20px] font-sans uppercase tracking-[0.2px] text-[#000000B3]">
+              <div className="inline-flex items-center text-[15px] md:text-[20px] font-sans uppercase tracking-[0.2px] text-[#000000B3]">
                 <span className="indicator-dot"></span> OUR ADVANTAGE
               </div>
             </div>
             <div className="md:col-span-2">
-              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.2rem] font-medium tracking-tight text-ink-primary leading-[1.12] mb-5">
+              <h2 className="max-w-[290px] md:max-w-none text-3xl sm:text-4xl md:text-5xl lg:text-[3.2rem] font-medium tracking-tight text-ink-primary leading-[1.12] mb-5">
                 Execution is our unfair advantage.
               </h2>
               <p className="text-base sm:text-lg text-ink-secondary leading-relaxed max-w-xl">
                 Most advisory firms stop at strategy.<br />
                 Most EPCs stop at construction.<br /><br />
-                <strong className="text-ink-primary font-semibold">
+                <strong className="text-ink-secondary font-normal">
                   Indiabridge remains hands-on through operational ramp-up.
                 </strong>
               </p>
@@ -53,9 +53,9 @@ export function AdvantageSection() {
           </div>
 
           {/* Asymmetric 3-Column Bento Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-4 md:gap-5 mb-16 reveal-on-scroll">
+          <div className="grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-3 md:gap-5 mb-16 reveal-on-scroll">
             {/* Column 1 (Left Tall Card): Spans 2 rows */}
-            <div className="md:row-span-2 md:col-start-1 md:row-start-1 relative rounded-xl sm:rounded-2xl overflow-hidden bg-[#111112] min-h-[260px] sm:min-h-[360px] md:min-h-[540px] lg:min-h-[620px] group shadow-sm">
+            <div className="md:row-span-2 md:col-start-1 md:row-start-1 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-[540px] lg:min-h-[620px] group shadow-sm">
               <img
                 src="/images/contact-field-director.jpg"
                 alt="Industrial Leadership and Execution"
@@ -74,7 +74,7 @@ export function AdvantageSection() {
             </div>
 
             {/* Column 2 (Middle Top Card): Precision Engineering */}
-            <div className="md:col-start-2 md:row-start-1 relative rounded-xl sm:rounded-2xl overflow-hidden bg-[#111112] min-h-[200px] sm:min-h-[220px] md:min-h-0 group shadow-sm">
+            <div className="md:col-start-2 md:row-start-1 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-0 group shadow-sm">
               <img
                 src="/images/advantage-precision-engineering.webp"
                 alt="High-Precision Industrial Engineering and Calibration"
@@ -93,7 +93,7 @@ export function AdvantageSection() {
             </div>
 
             {/* Column 3 (Right Tall Card): Spans 2 rows */}
-            <div className="md:row-span-2 md:col-start-3 md:row-start-1 relative rounded-xl sm:rounded-2xl overflow-hidden bg-[#111112] min-h-[260px] sm:min-h-[360px] md:min-h-[540px] lg:min-h-[620px] group shadow-sm">
+            <div className="md:row-span-2 md:col-start-3 md:row-start-1 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-[540px] lg:min-h-[620px] group shadow-sm">
               <img
                 src="/images/faqsection.webp"
                 alt="Global Industrial Operations and Engineering"
@@ -112,7 +112,7 @@ export function AdvantageSection() {
             </div>
 
             {/* Column 2 (Middle Bottom Card): Advanced Automation */}
-            <div className="md:col-start-2 md:row-start-2 relative rounded-xl sm:rounded-2xl overflow-hidden bg-[#111112] min-h-[220px] md:min-h-0 group shadow-sm">
+            <div className="md:col-start-2 md:row-start-2 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-0 group shadow-sm">
               <img
                 src="/images/advantage-advanced-automation.webp"
                 alt="Automated Cleanroom Robotics and Advanced Facility Operations"
@@ -135,7 +135,7 @@ export function AdvantageSection() {
           <div className="grid grid-cols-1 md:grid-cols-[380px_1fr_1fr] gap-y-10 md:gap-y-14 gap-x-8 md:gap-x-10 lg:gap-x-12 reveal-on-scroll">
             {/* Row 1: Col 1 Title */}
             <div className="text-2xl sm:text-3xl md:text-[36px] font-medium text-ink-primary leading-tight">
-              Why clients choose<br />us:
+              Why clients choose<span className="hidden md:inline"><br /></span>{' '}us:
             </div>
 
             {/* Row 1: Col 2 (Item 1) */}

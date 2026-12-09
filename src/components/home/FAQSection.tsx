@@ -27,16 +27,17 @@ export function FAQSection() {
         />
       </div>
 
-      <div className="relative z-10 w-full max-w-[1700px] mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-[360px_1fr] xl:grid-cols-[400px_1fr] gap-12 lg:gap-20 xl:gap-28 items-start">
+      <div className="relative z-10 w-full max-w-page-frame mx-auto px-page">
+        <div className="grid grid-cols-1 lg:grid-cols-[360px_1fr] xl:grid-cols-[400px_1fr] gap-0 lg:gap-20 xl:gap-28 items-start">
           {/* Left Column: Frameless Eyebrow, Avatar, Copy & Button */}
-          <div className="flex flex-col items-start pt-1">
+          <div className="contents lg:flex lg:flex-col lg:items-start lg:pt-1">
             {/* Eyebrow */}
             <div className="inline-flex items-center gap-2.5 text-[15px] font-normal text-ink-primary mb-10">
               <span className="w-2.5 h-2.5 rounded-full bg-[#f9452c] shrink-0 inline-block" />
               <span>FAQ</span>
             </div>
 
+            <div className="order-last lg:order-none flex flex-col items-start mt-12 lg:mt-0">
             {/* Engineer Avatar */}
             <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden bg-white shadow-sm mb-6 border border-black/5">
               <img
@@ -108,6 +109,7 @@ export function FAQSection() {
                 </span>
               </span>
             </Link>
+            </div>
           </div>
 
           {/* Right Column: Large Heading & Clean Accordion */}

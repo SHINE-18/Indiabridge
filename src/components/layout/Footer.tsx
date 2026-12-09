@@ -39,9 +39,9 @@ export function Footer() {
         backgroundPosition: 'top left',
       }}
     >
-      <div className="w-full max-w-[1700px] mx-auto px-6 md:px-12 flex flex-col justify-between flex-1 relative z-10">
+      <div className="w-full max-w-page-frame mx-auto px-page flex flex-col justify-between flex-1 relative z-10">
         {/* Top 3-Column Grid with Full-Height Connecting Vertical Hairline Dividers */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[33%_35.5%_1fr] border-t border-b border-white/10 flex-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[33%_35.5%_1fr] border-b border-white/10 flex-1">
           {/* Part 1: Bio & Vision */}
           <div className="flex flex-col justify-start gap-8 sm:gap-10 pr-6 md:pr-10 lg:pr-14 pt-5 sm:pt-6 md:pt-7 lg:pt-8 pb-8 sm:pb-10 md:pb-12 lg:pb-14 border-b md:border-b-0 md:col-span-2 lg:col-span-1 md:border-b lg:border-b-0 md:border-r-0 lg:border-r border-white/10">
             <p className="text-white/60 text-[18px] leading-[32px] max-w-md">

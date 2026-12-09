@@ -245,7 +245,7 @@ export function ProblemSection() {
 
   return (
     <section className="pt-[110px] pb-12 relative bg-surface-primary border-b border-black/25 overflow-hidden" id="problem">
-      <div className="w-full max-w-[1700px] mx-auto px-4 sm:px-6 md:px-8 relative">
+      <div className="w-full max-w-page-frame mx-auto px-page relative">
         {/* Architectural Wireframe Sketch Background */}
         <div
           aria-hidden="true"
@@ -265,7 +265,7 @@ export function ProblemSection() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 md:gap-12 items-start">
             {/* Left Column: Eyebrow */}
             <div className="md:col-span-1 reveal-on-scroll">
-              <div className="inline-flex items-center gap-2.5 text-[13px] sm:text-[15px] md:text-[20px] font-sans uppercase text-ink-secondary tracking-[0.14em] font-medium">
+              <div className="inline-flex items-center gap-2.5 text-[15px] md:text-[20px] font-sans uppercase text-ink-secondary tracking-normal md:tracking-[0.14em] font-normal md:font-medium">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#f9452c] shrink-0 inline-block" />
                 <span>THE PROBLEM</span>
               </div>
@@ -321,7 +321,7 @@ export function ProblemSection() {
     </div>
 
       {/* ================= LOWER AREA (QUOTE & CAROUSEL) WITH VERTICAL HAIRLINE DIVIDERS ================= */}
-      <div className="w-full max-w-[1700px] mx-auto px-0 md:px-8 relative mt-16 md:mt-24">
+      <div className="w-full max-w-page-frame mx-auto px-0 framer-tablet:px-page framer-desktop:px-page framer-ultrawide:px-page relative mt-16 md:mt-24">
         {/* Manifesto Divider & Centered Quote (Maintains side gutters on mobile) */}
         <div className="px-4 sm:px-6 md:px-0">
           <div className="relative z-10 flex flex-col items-center">
@@ -332,9 +332,9 @@ export function ProblemSection() {
           </div>
         </div>
 
-        {/* SLIDING IMAGE CAROUSEL / MARQUEE (Full-bleed edge-to-edge on mobile, padded on desktop) */}
+        {/* Sliding image carousel */}
         <div
-          className="relative z-10 w-full overflow-hidden mt-6 mb-4 py-2"
+          className="relative left-1/2 z-10 w-screen -translate-x-1/2 overflow-hidden mt-6 mb-4 py-2"
           id="problemCarousel"
           role="region"
           aria-label="Industrial projects sliding gallery"

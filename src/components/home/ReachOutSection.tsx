@@ -16,12 +16,12 @@ export function ReachOutSection() {
         />
       </div>
 
-      <div className="w-full max-w-[1700px] mx-auto px-6 md:px-12 relative z-10">
+      <div className="w-full max-w-page-frame mx-auto px-page relative z-10">
         <div className="reveal-on-scroll mb-12 sm:mb-16">
-          <div className="inline-flex items-center text-[14px] sm:text-[15px] font-normal tracking-[0.02em] text-neutral-600 mb-6">
+          <div className="inline-flex items-center text-[15px] font-normal tracking-[0.02em] text-neutral-600 mb-6">
             <span className="w-2.5 h-2.5 rounded-full bg-[#f9452c] inline-block mr-2.5"></span> Reach out
           </div>
-          <h2 className="text-3xl sm:text-5xl md:text-7xl lg:text-[76px] xl:text-[84px] font-medium tracking-tight text-neutral-900 leading-[1.02]">
+          <h2 className="max-w-[320px] md:max-w-none text-[56px] sm:text-6xl md:text-7xl lg:text-[76px] xl:text-[84px] font-medium tracking-tight text-neutral-900 leading-[1.02]">
             Ready to build?<br />
             Contact us today
           </h2>
@@ -44,12 +44,12 @@ export function ReachOutSection() {
 
         {/* Floating Card Overlay - positioned at the TOP of the banner */}
         <div className="absolute top-0 left-0 w-full pointer-events-none z-20">
-          <div className="w-full max-w-[1700px] mx-auto px-6 md:px-12 relative">
-            <div className="absolute top-[-70px] right-6 md:right-12 z-20 w-[calc(100%-48px)] sm:w-[320px] md:w-[340px] rounded-sm overflow-hidden shadow-2xl bg-white pointer-events-auto">
+          <div className="w-full max-w-page-frame mx-auto relative">
+            <div className="absolute top-[-50px] md:top-[-70px] right-page z-20 w-[min(220px,calc(100%-2*var(--page-gutter)))] sm:w-[320px] md:w-[340px] rounded-sm overflow-hidden shadow-2xl bg-white pointer-events-auto">
               {/* Red "Get in touch" Header */}
               <Link
                 href="/contact"
-                className="w-full h-[70px] bg-[#f9452c] text-white px-7 flex items-center justify-between font-semibold text-[21px] sm:text-[22px] tracking-tight hover:bg-[#e03820] transition-colors group"
+                className="w-full h-[50px] md:h-[70px] bg-[#f9452c] text-white px-5 md:px-7 flex items-center justify-between font-semibold text-[18px] sm:text-[22px] tracking-tight hover:bg-[#e03820] transition-colors group"
               >
                 <span>Get in touch</span>
                 <svg
@@ -67,7 +67,7 @@ export function ReachOutSection() {
               </Link>
 
               {/* Contact Details Body - Vertically Stacked to Match Reference */}
-              <div className="w-full p-7 sm:p-8 space-y-7 sm:space-y-8 bg-white">
+              <div className="w-full p-5 sm:p-8 space-y-5 sm:space-y-8 bg-white">
                 {/* Email */}
                 <div>
                   <svg
@@ -84,7 +84,7 @@ export function ReachOutSection() {
                   </svg>
                   <a
                     href="mailto:inquiries@indiabridgecp.com"
-                    className="block text-[16px] sm:text-[17px] text-neutral-900 font-normal hover:text-[#f9452c] transition-colors leading-tight"
+                    className="block text-[15px] sm:text-[17px] text-neutral-900 font-normal hover:text-[#f9452c] transition-colors leading-tight break-all"
                   >
                     inquiries@indiabridgecp.com
                   </a>

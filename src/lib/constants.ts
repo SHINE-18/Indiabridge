@@ -73,7 +73,7 @@ export const siteFacts = {
     // Default false: hides /projects and detail pages from nav, footer, sitemap, and renders 404 until real case studies arrive
     showProjects: false,
     // Default false: gates testimonial slider until client provides written permission and real verified clients
-    showTestimonials: false,
+    showTestimonials: true,
     // Default false: gates leadership section on /about until real team photos & bios are supplied
     showLeadership: false,
   },

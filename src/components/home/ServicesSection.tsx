@@ -4,10 +4,10 @@ import { SERVICES } from '@/lib/data';
 export function ServicesSection() {
   return (
     <section className="relative pt-[110px] pb-20 bg-white border-b border-black/25 overflow-hidden" id="services">
-      <div className="w-full max-w-[1700px] mx-auto px-4 sm:px-6 md:px-8 relative">
+      <div className="w-full max-w-page-frame mx-auto px-page relative">
         {/* Content Container */}
         <div className="relative z-10">
-          <div className="inline-flex items-center gap-2.5 text-[13px] sm:text-[15px] md:text-[20px] font-sans uppercase tracking-[0.14em] font-medium text-ink-secondary mb-8 sm:mb-12 reveal-on-scroll">
+          <div className="inline-flex items-center gap-2.5 text-[15px] md:text-[20px] font-sans uppercase tracking-normal md:tracking-[0.14em] font-normal md:font-medium text-ink-secondary mb-8 sm:mb-12 reveal-on-scroll">
             <span className="w-2.5 h-2.5 rounded-full bg-[#f9452c] shrink-0 inline-block" />
             <span>WHAT WE DO</span>
           </div>

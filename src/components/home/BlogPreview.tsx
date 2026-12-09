@@ -4,13 +4,13 @@ import Link from 'next/link';
 export function BlogPreview() {
   return (
     <section className="pt-[110px] pb-20 md:pb-20 bg-white" id="blog">
-      <div className="w-full max-w-[1700px] mx-auto px-6 md:px-12">
+      <div className="w-full max-w-page-frame mx-auto px-page">
         {/* 3-Column Grid with Full-Height Connecting Vertical Hairline Dividers & Bottom Border */}
         <div className="grid grid-cols-1 md:grid-cols-3 border-b border-black/25 reveal-on-scroll">
           {/* ================= ROW 1: HEADER SECTION ================= */}
 
           {/* Column 1 Header: Eyebrow */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pt-0 pb-4 md:pb-16 border-b-0 md:border-r border-black/10 flex flex-col justify-start">
+          <div className="flex px-0 md:px-2.5 lg:px-3 pt-0 pb-4 md:pb-16 border-b-0 md:border-r border-black/10 flex-col justify-start">
             <div className="inline-flex items-center gap-2.5 text-[15px] sm:text-[16px] text-ink-primary font-normal pt-1">
               <span className="w-2.5 h-2.5 rounded-full bg-[#f9452c] shrink-0 inline-block" />
               <span>Blog posts</span>
@@ -18,7 +18,7 @@ export function BlogPreview() {
           </div>
 
           {/* Column 2 Header: Large Headline "Blog articles" */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pt-4 md:pt-0 pb-6 md:pb-16 border-b-0 md:border-r border-black/10 flex flex-col justify-start">
+          <div className="px-0 md:px-2.5 lg:px-3 pt-0 pb-6 md:pb-16 border-b-0 md:border-r border-black/10 flex flex-col justify-start">
             <h2 className="text-4xl sm:text-6xl md:text-[68px] lg:text-[76px] xl:text-[84px] font-medium tracking-tight text-ink-primary leading-[0.96]">
               Blog<br />
               articles
@@ -26,14 +26,14 @@ export function BlogPreview() {
           </div>
 
           {/* Column 3 Header: Description & "All articles" Button */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pt-4 md:pt-0 pb-10 md:pb-16 border-b md:border-b-0 border-black/25 flex flex-col justify-start">
+          <div className="px-0 md:px-2.5 lg:px-3 pt-0 pb-8 md:pb-16 border-black/25 flex flex-col justify-start">
             <p className="text-ink-secondary text-[16px] sm:text-[17px] leading-relaxed max-w-sm mb-6 sm:mb-8 pt-1">
               Perspectives on industrial execution, plant commissioning, and supply chain localisation across India.
             </p>
             <div>
               <Link
                 href="/blog"
-                className="relative overflow-hidden inline-flex items-center gap-3 p-1.5 pr-5 rounded-full bg-[#f4f4f5] transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] active:scale-[0.97] group cursor-pointer w-fit shadow-sm"
+                className="relative overflow-hidden inline-flex items-center gap-3 p-1.5 pr-5 rounded-md md:rounded-full bg-[#f4f4f5] transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] active:scale-[0.97] group cursor-pointer w-fit shadow-sm"
               >
                 {/* Orange Fill Bar that swipes/expands across the entire pill from the left */}
                 <span
@@ -42,7 +42,7 @@ export function BlogPreview() {
                 />
 
                 {/* Circular Arrow Badge */}
-                <span className="relative z-10 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#f9452c] group-hover:bg-white text-white group-hover:text-[#f9452c] flex items-center justify-center shrink-0 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 shadow-sm">
+                <span className="relative z-10 w-9 h-9 sm:w-10 sm:h-10 rounded-md md:rounded-full bg-[#f9452c] group-hover:bg-white text-white group-hover:text-[#f9452c] flex items-center justify-center shrink-0 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105 shadow-sm">
                   <span className="relative w-4 h-4 overflow-hidden flex items-center justify-center">
                     {/* Primary arrow slides out right */}
                     <svg
@@ -89,13 +89,13 @@ export function BlogPreview() {
           {/* ================= ROW 2: CARDS SECTION ================= */}
 
           {/* Column 1 Card: Factory finished */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 py-8 md:pt-0 md:pb-24 lg:pb-32 border-b border-black/25 md:border-b-0 md:border-r border-black/10">
+          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pb-3 md:pt-0 md:pb-24 lg:pb-32 md:border-r border-black/10">
             <Link
               href="/blog/why-india-manufacturing-projects-fail"
               className="group block h-full focus:outline-none"
             >
-              <div className="flex flex-col gap-4">
-                <div className="relative aspect-[16/10] rounded-xl sm:rounded-2xl overflow-hidden bg-surface-subtle shadow-card">
+              <div className="flex flex-col gap-2 md:gap-4">
+                <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-md md:rounded-xl overflow-hidden bg-surface-subtle shadow-card">
                   <img
                     src="/images/blog-01-factory-failure.webp"
                     alt="Why India Manufacturing Projects Fail After the Factory Is Finished"
@@ -105,7 +105,7 @@ export function BlogPreview() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
                   />
                 </div>
-                <h3 className="text-[18px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
+                <h3 className="text-[15px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
                   Why India Manufacturing Projects Fail After the Factory Is Finished
                 </h3>
               </div>
@@ -113,13 +113,13 @@ export function BlogPreview() {
           </div>
 
           {/* Column 2 Card: China+1 Strategy */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 py-8 md:pt-0 md:pb-24 lg:pb-32 border-b border-black/25 md:border-b-0 md:border-r border-black/10">
+          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pb-3 md:pt-0 md:pb-24 lg:pb-32 md:border-r border-black/10">
             <Link
               href="/blog/china-plus-one-decision-not-strategy"
               className="group block h-full focus:outline-none"
             >
-              <div className="flex flex-col gap-4">
-                <div className="relative aspect-[16/10] rounded-xl sm:rounded-2xl overflow-hidden bg-surface-subtle shadow-card">
+              <div className="flex flex-col gap-2 md:gap-4">
+                <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-md md:rounded-xl overflow-hidden bg-surface-subtle shadow-card">
                   <img
                     src="/images/blog-03-china-plus-one.webp"
                     alt="China+1 Is a Decision, Not a Strategy"
@@ -129,7 +129,7 @@ export function BlogPreview() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
                   />
                 </div>
-                <h3 className="text-[18px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
+                <h3 className="text-[15px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
                   China+1 Is a Decision, Not a Strategy
                 </h3>
               </div>
@@ -137,13 +137,13 @@ export function BlogPreview() {
           </div>
 
           {/* Column 3 Card: Commissioning */}
-          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pt-8 md:pt-0 md:pb-24 lg:pb-32">
+          <div className="px-1.5 sm:px-2 md:px-2.5 lg:px-3 pt-0 md:pt-0 md:pb-24 lg:pb-32">
             <Link
               href="/blog/commissioning-is-not-success"
               className="group block h-full focus:outline-none"
             >
-              <div className="flex flex-col gap-4">
-                <div className="relative aspect-[16/10] rounded-xl sm:rounded-2xl overflow-hidden bg-surface-subtle shadow-card">
+              <div className="flex flex-col gap-2 md:gap-4">
+                <div className="relative aspect-[3/2] md:aspect-[16/10] rounded-md md:rounded-xl overflow-hidden bg-surface-subtle shadow-card">
                   <img
                     src="/images/blog-02-risk-ownership.webp"
                     alt="Commissioning Is Not Success: The Gap Before Stable Operations"
@@ -153,7 +153,7 @@ export function BlogPreview() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
                   />
                 </div>
-                <h3 className="text-[18px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
+                <h3 className="text-[15px] sm:text-[19px] md:text-[20px] font-medium text-ink-primary leading-snug tracking-tight pt-1 group-hover:text-[#f9452c] transition-colors">
                   Commissioning Is Not Success: The Gap Before Stable Operations
                 </h3>
               </div>

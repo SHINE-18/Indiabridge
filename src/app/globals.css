@@ -48,6 +48,7 @@
 
     --container-max: 1920px;
     --container-content: 1700px;
+    --page-gutter: 16px;
 
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   }
@@ -196,3 +197,10 @@
   }
 }
 
+@media (min-width: 810px) {
+  :root { --page-gutter: 32px; }
+}
+
+@media (min-width: 1200px) {
+  :root { --page-gutter: 40px; }
+}
