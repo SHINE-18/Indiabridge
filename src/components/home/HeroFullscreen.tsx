@@ -40,7 +40,7 @@ export function HeroFullscreen() {
         {/* Top Headline - Emerges smoothly from the middle/sky */}
         <div className="pt-[21dvh] [@media(min-width:810px)]:pt-32 lg:pt-36 w-full flex justify-center animate-hero-headline">
           <h1
-            className="text-white font-medium text-center uppercase whitespace-nowrap select-none text-[clamp(1.25rem,5.6vw,105px)] tracking-[-0.035em] sm:tracking-[-0.04em] leading-none [backface-visibility:hidden]"
+            className="text-white font-medium text-center uppercase whitespace-nowrap select-none text-[clamp(1.25rem,6vw,105px)] [@media(min-width:810px)]:text-[clamp(1.25rem,5.6vw,105px)] tracking-[-0.035em] sm:tracking-[-0.04em] leading-none [backface-visibility:hidden]"
             style={{
               fontFamily: 'var(--font-inter), sans-serif',
               fontFeatureSettings: "'cv05' on, 'cv11' on",
