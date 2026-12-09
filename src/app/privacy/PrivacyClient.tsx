@@ -34,7 +34,7 @@ export function PrivacyClient() {
               <span className="text-[#f9452c] text-xl font-bold leading-none shrink-0 mt-0.5">⚠️</span>
               <div>
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-[#f9452c] mb-2 font-mono">
-                  [DRAFT — For Legal Review Only]
+                  [DRAFT: For Legal Review Only]
                 </h2>
                 <p className="text-xs sm:text-sm text-[#44444e] leading-relaxed">
                   This document is an operational policy draft prepared for Indiabridge Capital Partners. It outlines data processing standards in accordance with India&apos;s Digital Personal Data Protection Act, 2023 (DPDP Act) and the UK General Data Protection Regulation (UK GDPR). This policy must be formally reviewed, approved, and registered by qualified legal counsel in India and the United Kingdom prior to formal commercial launch.

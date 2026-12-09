@@ -34,7 +34,7 @@ export function TermsClient() {
               <span className="text-[#f9452c] text-xl font-bold leading-none shrink-0 mt-0.5">⚠️</span>
               <div>
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-[#f9452c] mb-2 font-mono">
-                  [DRAFT — For Legal Review Only]
+                  [DRAFT: For Legal Review Only]
                 </h2>
                 <p className="text-xs sm:text-sm text-[#44444e] leading-relaxed">
                   These terms are provisional operational conditions prepared for Indiabridge Capital Partners. They outline the legal parameters regarding use of this website, intellectual property ownership, and advisory disclaimers. This text must be formally evaluated, adapted, and approved by qualified commercial solicitors before public enterprise deployment.
@@ -78,7 +78,7 @@ export function TermsClient() {
                 3. Statutory &amp; Regulatory Disclaimers
               </h2>
               <p>
-                Industrial project parameters in India — including state capital subsidies, Production Linked Incentives (PLI), industrial land allotments, power tariffs, environmental permissions (CTE/CTO/EC), and factory inspectorate approvals — are governed by statutory authorities and evolving governmental notifications.
+                Industrial project parameters in India, including state capital subsidies, Production Linked Incentives (PLI), industrial land allotments, power tariffs, environmental permissions (CTE/CTO/EC), and factory inspectorate approvals, are governed by statutory authorities and evolving governmental notifications.
               </p>
               <p>
                 While Indiabridge strives to ensure that published insights reflect verified ground realities, no representation or warranty (express or implied) is made as to the accuracy, completeness, or continuing applicability of statutory information. Clients must verify specific site parameters through project-specific due diligence.

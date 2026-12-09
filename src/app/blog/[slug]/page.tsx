@@ -57,7 +57,7 @@ const articlesDatabase: Record<string, ArticleData> = {
     category: 'Industrial',
     heroImage: '/images/blog-02-risk-ownership.webp',
     leadParagraph:
-      'International manufacturers entering India are rarely short on advice. Strategy firms, brokers, and advisors provide endless decks—yet accountability remains absent.',
+      'International manufacturers entering India are rarely short on advice. Strategy firms, brokers, and advisors provide endless decks, yet accountability remains absent.',
     bodyParagraphs: [
       'When contractors fail to mobilise or statutory permits hit administrative bottlenecks, theoretical advice offers zero protection to capital.',
       'Execution risk is resolved on the ground through daily site coordination, direct vendor negotiations, and uncompromising quality discipline.',

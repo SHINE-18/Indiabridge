@@ -114,7 +114,7 @@ export const ENGAGEMENT_OPTIONS = [
   },
   {
     value: 'bot',
-    label: 'Build–Operate–Transfer (BOT) Operational Ramp-Up',
+    label: 'Build, Operate and Transfer (BOT) Operational Ramp Up',
     description: 'Interim operations management, ramp-up & leadership handover',
   },
   {

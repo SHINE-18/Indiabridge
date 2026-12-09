@@ -31,7 +31,7 @@ export const blogArticles: BlogArticle[] = [
     paragraphs: [
       'In international manufacturing entries, project milestones are overwhelmingly indexed to physical milestones: land acquisition, slab casting, structural roof erection, and machine installation. When the handover ribbon is cut, boards frequently assume execution risk has dropped to zero.',
       'In reality, the most volatile period of any India industrial project begins the morning after handover. Vendor qualification bottlenecks, micro-voltage stability, local quality compliance discrepancies, and supervisory capability gaps routinely delay target cycle times by 6 to 18 months.',
-      'Indiabridge prevents this by enforcing operational readiness workstreams twelve months before civil completion—embedding local operating cadence, supply chain validation, and plant leadership on the ground from day one.',
+      'Indiabridge prevents this by enforcing operational readiness workstreams twelve months before civil completion, embedding local operating cadence, supply chain validation, and plant leadership on the ground from day one.',
     ],
   },
   {

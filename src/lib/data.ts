@@ -230,7 +230,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     content: [
       'When entering India, global manufacturers often assemble management consultancies, legal firms, accounting advisory groups, and local design architects. Yet when costs overrun and commissioning slips, each party points to clauses limiting operational liability.',
       'In high-stakes industrial environments, advice without ground-level ownership creates false confidence at the board level while exposing local operating teams to friction.',
-      'Single accountability is the model that aligns incentives. By having one accountable partner who manages the lifecycle — from state industrial development negotiations to contractor coordination and shop-floor calibration — boards regain governance over their capital.',
+      'Single accountability is the model that aligns incentives. By having one accountable partner who manages the lifecycle, from state industrial development negotiations to contractor coordination and shop floor calibration, boards regain governance over their capital.',
     ],
   },
   {
@@ -239,7 +239,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     tag: 'Supply Chain Strategy',
     title: 'China+1 Is a Decision, Not a Strategy',
     excerpt:
-      'Moving manufacturing capacity to India requires deep tooling adaptation, tier-2 vendor qualification, and material engineering — not simply replicating an existing bill of materials.',
+      'Moving manufacturing capacity to India requires deep tooling adaptation, tier 2 vendor qualification, and material engineering. It requires more than replicating an existing bill of materials.',
     readTime: '7 min read',
     date: 'August 2026',
     image: '/images/blog-03-china-plus-one.webp',
@@ -284,7 +284,7 @@ export const METHODOLOGY_PHASES: MethodologyPhase[] = [
   {
     phase: 'PHASE 01',
     title: 'Discovery & Strategy Alignment',
-    duration: 'Weeks 1–6',
+    duration: 'Weeks 1 to 6',
     description:
       'We work with boards and leadership teams to define India entry objectives, risk tolerance, governance expectations, and success metrics before execution begins. We stress-test assumptions on land, labour costs, supply chain depth, and lead times.',
     deliverables: [
@@ -296,7 +296,7 @@ export const METHODOLOGY_PHASES: MethodologyPhase[] = [
   {
     phase: 'PHASE 02',
     title: 'Concept & Feasibility Development',
-    duration: 'Weeks 7–16',
+    duration: 'Weeks 7 to 16',
     description:
       'We translate intent into executable plans through rigorous feasibility studies, multi-state location selection, incentive negotiation, statutory environmental compliance roadmaps, and operating model designs grounded in Indian realities.',
     deliverables: [
@@ -308,7 +308,7 @@ export const METHODOLOGY_PHASES: MethodologyPhase[] = [
   {
     phase: 'PHASE 03',
     title: 'Industrial Design & Execution',
-    duration: 'Months 5–18',
+    duration: 'Months 5 to 18',
     description:
       'We oversee factory architectural design, engineering coordination, PMC and EPC governance, and site construction control to ensure cost, schedule, and quality discipline. We manage vendor bidding, contracts, and quality audits.',
     deliverables: [
@@ -320,7 +320,7 @@ export const METHODOLOGY_PHASES: MethodologyPhase[] = [
   {
     phase: 'PHASE 04',
     title: 'Delivery, Stabilisation & Support',
-    duration: 'Months 19–24+',
+    duration: 'Months 19 to 24+',
     description:
       'We remain engaged through plant ramp-up and operational stabilisation, embedding local leadership, standard operating procedures, ISO/IATF quality systems, and safety culture until the operation performs reliably and predictably.',
     deliverables: [

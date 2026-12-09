@@ -281,7 +281,7 @@ export function ProblemSection() {
                 Most companies entering India don’t struggle because of ambition or capital. They struggle
                 because execution is underestimated. Factories get built, but operations don’t stabilize. Teams
                 get hired, but systems don’t integrate. Plans look good on slides, but reality unfolds
-                differently on the ground. India rewards those who plan for complexity — and punishes those who
+                differently on the ground. India rewards those who plan for complexity and punishes those who
                 don’t.
               </p>
 

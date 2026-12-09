@@ -211,7 +211,7 @@ export default function ProjectDetailClient({ project, relatedProjects }: Projec
             <div className="w-full max-w-[1200px] mx-auto px-5 sm:px-8 md:px-12">
               {/* Centered Heading — Unique per project */}
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-[#111112] text-center mb-12 sm:mb-16 reveal-on-scroll">
-                Related Projects — {project.title}
+                Related Projects for {project.title}
               </h2>
 
               {/* Two Related Projects (2-Column Grid) */}

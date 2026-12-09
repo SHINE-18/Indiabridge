@@ -30,7 +30,7 @@ export function EngagementSection() {
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#52525b] shrink-0" />
-                  Build–Operate–Transfer mandates
+                  Build, Operate and Transfer mandates
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#52525b] shrink-0" />

@@ -61,7 +61,7 @@ export function HeroFullscreen() {
               and built to reduce risk.
             </h2>
             <h2 className="[@media(min-width:810px)]:hidden text-[20px] font-medium tracking-tight text-white leading-[1.1] mb-2">
-              Your manufacturing base in India — designed, delivered, and de-risked.
+              Your manufacturing base in India, designed and delivered to reduce risk.
             </h2>
             <p className="hidden [@media(min-width:810px)]:block text-white/85 text-xs sm:text-sm md:text-[15px] lg:text-[16px] leading-relaxed max-w-sm sm:max-w-md">
               We help global manufacturers enter India with confidence,
@@ -69,7 +69,7 @@ export function HeroFullscreen() {
               sustainably while significantly reducing execution risk.
             </p>
             <p className="[@media(min-width:810px)]:hidden text-white/85 text-[12px] leading-[1.4]">
-              We help global manufacturers enter India with confidence, build world-class industrial operations, and scale sustainably — without execution risk.
+              We help global manufacturers enter India with confidence, build world class industrial operations, and scale sustainably while reducing execution risk.
             </p>
           </div>
         </div>

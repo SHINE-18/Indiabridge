@@ -22,7 +22,7 @@ const PROJECTS: ProjectItem[] = [
     location: 'Sanand, Gujarat, India',
     image: '/images/marquee-precision-assembly.webp',
     description:
-      'A 125,000 sq.ft cleanroom SMT electronics plant delivered under a Build–Operate–Transfer mandate with single-window GIDC clearance, power infrastructure, and VDA 6.3 automotive compliance.',
+      'A 125,000 sq.ft cleanroom SMT electronics plant delivered under a Build, Operate and Transfer mandate with single window GIDC clearance, power infrastructure, and VDA 6.3 automotive compliance.',
   },
   {
     id: 'northbridge-townhouse',
