@@ -158,12 +158,6 @@ export function DrawerNav({ isOpen, onClose }: DrawerNavProps) {
             >
               {siteFacts.contact.generalEmail}
             </a>
-            <a
-              href={`tel:${siteFacts.contact.phone.replace(/\s+/g, '')}`}
-              className="text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
-            >
-              {siteFacts.contact.phone}
-            </a>
           </div>
 
           {/* Socials Block */}

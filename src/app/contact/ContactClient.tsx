@@ -210,20 +210,8 @@ export default function ContactClient() {
                         </div>
                         <p className="text-xs sm:text-sm text-[#44444e] leading-relaxed">
                           {siteFacts.addresses.indiaHq.street},<br />
-                          {siteFacts.addresses.indiaHq.city}, {siteFacts.addresses.indiaHq.region} {siteFacts.addresses.indiaHq.postalCode}, {siteFacts.addresses.indiaHq.country}
+                          {siteFacts.addresses.indiaHq.region}, {siteFacts.addresses.indiaHq.country}
                         </p>
-                      </div>
-                      <div className="pt-3 border-t border-black/[0.08]">
-                        <div className="text-sm font-semibold text-[#111112] mb-1">
-                          Direct Industrial Desk
-                        </div>
-                        <a
-                          href={`tel:${siteFacts.contact.phone.replace(/\s+/g, '')}`}
-                          className="text-xs sm:text-sm font-mono text-[#111112] hover:text-[#55555e] font-medium block"
-                        >
-                          {siteFacts.contact.phone}
-                        </a>
-                        <span className="text-[12px] text-[#66666e] block mt-0.5">Corporate Line: {siteFacts.contact.phoneOffice}</span>
                       </div>
                     </div>
                   </div>

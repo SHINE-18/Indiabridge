@@ -99,15 +99,12 @@ const organizationSchema = {
   address: {
     '@type': 'PostalAddress',
     streetAddress: siteFacts.addresses.indiaHq.street,
-    addressLocality: siteFacts.addresses.indiaHq.city,
     addressRegion: siteFacts.addresses.indiaHq.region,
-    postalCode: siteFacts.addresses.indiaHq.postalCode,
     addressCountry: siteFacts.addresses.indiaHq.countryCode,
   },
   contactPoint: [
     {
       '@type': 'ContactPoint',
-      telephone: siteFacts.contact.phone,
       contactType: 'customer service',
       email: siteFacts.contact.generalEmail,
       areaServed: ['IN', 'GB', 'US', 'DE', 'JP'],

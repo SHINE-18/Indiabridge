@@ -141,7 +141,7 @@ export function TermsClient() {
                 <p className="font-semibold">{siteFacts.brand.legalName}</p>
                 <p>Email: {siteFacts.contact.generalEmail}</p>
                 <p>Mandates Desk: {siteFacts.contact.partnersEmail}</p>
-                <p>Location: {siteFacts.addresses.indiaHq.city}, India</p>
+                <p>Location: {siteFacts.addresses.indiaHq.region}, {siteFacts.addresses.indiaHq.country}</p>
               </div>
             </section>
           </div>

@@ -69,12 +69,6 @@ export function Footer() {
               <div className="text-[17px] font-normal text-white/50 mb-2.5">Let&apos;s talk</div>
               <div className="flex flex-col gap-1 text-[17px] sm:text-[19px] lg:text-[21px] font-medium text-white break-words">
                 <a
-                  href={`tel:${siteFacts.contact.phone.replace(/\s+/g, '')}`}
-                  className="group w-fit inline-block hover:text-white/80 transition-colors"
-                >
-                  <RollingText>{siteFacts.contact.phone}</RollingText>
-                </a>
-                <a
                   href={`mailto:${siteFacts.contact.generalEmail}`}
                   className="group w-fit inline-block hover:text-white/80 transition-colors"
                 >

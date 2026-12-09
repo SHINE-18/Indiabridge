@@ -76,8 +76,8 @@ export function AdvantageSection() {
             {/* Column 2 (Middle Top Card): Precision Engineering */}
             <div className="md:col-start-2 md:row-start-1 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-0 group shadow-sm">
               <img
-                src="/images/advantage-precision-engineering.webp"
-                alt="High-Precision Industrial Engineering and Calibration"
+                src="/images/advantage-site-planning.webp"
+                alt="Construction plans and hard hat at an industrial site"
                 width={600}
                 height={300}
                 loading="lazy"
@@ -114,8 +114,8 @@ export function AdvantageSection() {
             {/* Column 2 (Middle Bottom Card): Advanced Automation */}
             <div className="md:col-start-2 md:row-start-2 relative rounded-sm md:rounded-xl overflow-hidden bg-[#111112] h-[270px] sm:h-[360px] md:h-auto md:min-h-0 group shadow-sm">
               <img
-                src="/images/advantage-advanced-automation.webp"
-                alt="Automated Cleanroom Robotics and Advanced Facility Operations"
+                src="/images/advantage-factory-equipment.webp"
+                alt="Manufacturing equipment in a bright industrial facility"
                 width={600}
                 height={300}
                 loading="lazy"

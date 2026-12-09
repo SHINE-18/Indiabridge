@@ -182,12 +182,12 @@ export default function ValuesClient() {
                       className="flex flex-col items-start reveal-on-scroll w-full min-w-0"
                     >
                       {/* Very Large Black Heading (Single Line on Wide Desktop, Clean Wrap on Tablet/Mobile) */}
-                      <h2 className="text-3xl sm:text-4xl md:text-[44px] lg:text-[48px] 2xl:text-[52px] font-semibold tracking-[-0.035em] text-[#111112] leading-[1.08] mb-4 sm:mb-5 w-full whitespace-normal break-words 2xl:whitespace-nowrap">
+                      <h2 className="text-[26px] [@media(min-width:810px)]:text-[32px] [@media(min-width:1200px)]:text-[38px] font-semibold tracking-[-0.025em] text-[#111112] !leading-[1.2] mb-4 w-full whitespace-normal break-words">
                         {val.heading}
                       </h2>
 
                       {/* Medium-gray supporting body text with comfortable line-height */}
-                      <div className="space-y-3 sm:space-y-4 text-base sm:text-lg md:text-[18px] text-[#4a4a52] leading-[1.6] max-w-2xl">
+                      <div className="space-y-3 sm:space-y-4 text-[16px] [@media(min-width:1200px)]:text-[17px] text-[#4a4a52] leading-[1.6] max-w-2xl">
                         {val.paragraphs.map((p, idx) => (
                           <p key={idx}>{p}</p>
                         ))}

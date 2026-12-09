@@ -22,20 +22,16 @@ export const siteFacts = {
     generalEmail: 'inquiries@indiabridgecp.com',
     // TODO(client): confirm dedicated mandates / executive email mailbox
     partnersEmail: 'partners@indiabridgecp.com',
-    // Confirmed operational line
-    phone: '+91 99250 07371',
-    // Additional switchboard line
-    phoneOffice: '+91 22 6900 8800',
   },
   addresses: {
     // Confirmed India Operations Headquarters
     indiaHq: {
       isConfirmed: true,
       title: 'India Operations Headquarters',
-      street: 'Level 14, Tower 2, One International Centre, Senapati Bapat Marg',
-      city: 'Mumbai',
-      region: 'Maharashtra',
-      postalCode: '400013',
+      street: 'SB Mall, TF, Visat Chandkheda Road',
+      city: '',
+      region: 'Gujarat',
+      postalCode: '',
       country: 'India',
       countryCode: 'IN',
     },
@@ -87,7 +83,6 @@ export const SITE_METADATA = {
   description: siteFacts.brand.description,
   url: siteFacts.urls.siteUrl,
   ogImage: siteFacts.urls.ogImage,
-  telephone: siteFacts.contact.phone,
   email: siteFacts.contact.generalEmail,
   address: siteFacts.addresses.indiaHq,
   socials: siteFacts.socials,

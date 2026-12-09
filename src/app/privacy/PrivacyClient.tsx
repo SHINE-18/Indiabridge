@@ -59,7 +59,7 @@ export function PrivacyClient() {
               <div className="p-4 sm:p-5 rounded-xl bg-[#f6f6f8] border border-black/[0.06] text-xs sm:text-sm font-mono text-[#111112] space-y-1">
                 <p className="font-semibold">{siteFacts.brand.legalName}</p>
                 <p>{siteFacts.addresses.indiaHq.street}</p>
-                <p>{siteFacts.addresses.indiaHq.city}, {siteFacts.addresses.indiaHq.region} {siteFacts.addresses.indiaHq.postalCode}, {siteFacts.addresses.indiaHq.country}</p>
+                <p>{siteFacts.addresses.indiaHq.region}, {siteFacts.addresses.indiaHq.country}</p>
                 <p>Enquiries: {siteFacts.contact.generalEmail}</p>
               </div>
             </section>
@@ -166,8 +166,7 @@ export function PrivacyClient() {
               <div className="p-4 sm:p-5 rounded-xl bg-[#f6f6f8] border border-black/[0.06] text-xs sm:text-sm font-mono text-[#111112] space-y-1">
                 <p><strong>Designation:</strong> Data Protection & Grievance Lead</p>
                 <p><strong>Email:</strong> {siteFacts.contact.generalEmail}</p>
-                <p><strong>Desk Telephone:</strong> {siteFacts.contact.phone}</p>
-                <p><strong>Postal Address:</strong> {siteFacts.addresses.indiaHq.street}, {siteFacts.addresses.indiaHq.city}, {siteFacts.addresses.indiaHq.region} {siteFacts.addresses.indiaHq.postalCode}, {siteFacts.addresses.indiaHq.country}</p>
+                <p><strong>Postal Address:</strong> {siteFacts.addresses.indiaHq.street}, {siteFacts.addresses.indiaHq.region}, {siteFacts.addresses.indiaHq.country}</p>
               </div>
               <p className="text-xs text-[#71717a] pt-2">
                 We endeavor to acknowledge and address all statutory grievances within thirty (30) days of receipt.

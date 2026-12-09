@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { siteFacts } from '@/lib/constants';
 
 export function ReachOutSection() {
   return (
@@ -90,26 +91,6 @@ export function ReachOutSection() {
                   </a>
                 </div>
 
-                {/* Phone */}
-                <div>
-                  <svg
-                    className="w-6 h-6 sm:w-[25px] sm:h-[25px] text-neutral-800 mb-2.5 sm:mb-3"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                  </svg>
-                  <a
-                    href="tel:+919925007371"
-                    className="block text-[16px] sm:text-[17px] text-neutral-900 font-normal hover:text-[#f9452c] transition-colors leading-tight"
-                  >
-                    +91 99250 07371
-                  </a>
-                </div>
 
                 {/* Address */}
                 <div>
@@ -127,9 +108,8 @@ export function ReachOutSection() {
                     <line x1="15" x2="15" y1="6" y2="21" />
                   </svg>
                   <div className="text-[16px] sm:text-[17px] text-neutral-900 font-normal leading-snug">
-                    Level 14, One International Centre,<br />
-                    Senapati Bapat Marg, Mumbai, India
-                    <span className="text-neutral-500 text-[13px] block mt-1">Global Liaison: London, UK</span>
+                    {siteFacts.addresses.indiaHq.street},<br />
+                    {siteFacts.addresses.indiaHq.region}, {siteFacts.addresses.indiaHq.country}
                   </div>
                 </div>
               </div>

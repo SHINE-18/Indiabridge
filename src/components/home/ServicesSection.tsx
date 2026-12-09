@@ -29,7 +29,7 @@ export function ServicesSection() {
                   />
                 </div>
                 <div className="flex flex-col">
-                  <h3 className="text-[30px] sm:text-[36px] md:text-4xl lg:text-[3.375rem] font-medium tracking-tight text-ink-primary leading-[1.12] pt-1 sm:pt-2 mb-3 sm:mb-4">
+                  <h3 className="text-[30px] sm:text-[36px] md:text-4xl lg:text-[3.375rem] font-medium tracking-tight text-ink-primary !leading-[1.2] pt-1 sm:pt-2 mb-3 sm:mb-4">
                     {service.title}
                   </h3>
                   <p className="text-[15px] sm:text-base md:text-lg text-ink-secondary leading-relaxed max-w-xl">
