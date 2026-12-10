@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { SERVICES } from '@/lib/data';
 
 export function ServicesSection() {
@@ -19,9 +20,10 @@ export function ServicesSection() {
                 className="grid grid-cols-1 md:grid-cols-[520px_1fr] gap-5 sm:gap-8 md:gap-14 lg:gap-16 items-start pb-12 sm:pb-14 md:pb-10 border-b border-black/25 last:border-b-0 last:pb-0 group reveal-on-scroll"
               >
                 <div className="relative w-full max-w-[520px] aspect-[520/346] rounded-lg overflow-hidden bg-surface-subtle shrink-0">
-                  <img
+                  <Image
                     src={service.image}
-                    alt={service.title}
+                    alt=""
+                    sizes="(max-width: 551px) calc(100vw - 32px), 520px"
                     width={520}
                     height={346}
                     loading="lazy"

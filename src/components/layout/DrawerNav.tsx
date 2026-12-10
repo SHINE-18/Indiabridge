@@ -59,6 +59,7 @@ export function DrawerNav({ isOpen, onClose }: DrawerNavProps) {
         isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
       }`}
       aria-hidden={!isOpen}
+      inert={!isOpen}
     >
       {/* Backdrop */}
       <div

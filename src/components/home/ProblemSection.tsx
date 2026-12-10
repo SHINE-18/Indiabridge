@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { siteFacts } from '@/lib/constants';
+import Image from 'next/image';
 
 export function ProblemSection() {
   const trackRef = useRef<HTMLDivElement>(null);
@@ -251,11 +252,13 @@ export function ProblemSection() {
           aria-hidden="true"
           className="absolute -top-6 sm:-top-10 md:-top-24 -left-[40px] sm:-left-[70px] md:-left-[100px] lg:-left-[240px] w-[522px] sm:w-[648px] md:w-[774px] lg:w-[882px] pointer-events-none select-none opacity-20 mix-blend-multiply z-0"
         >
-          <img
+          <Image
             src="/images/wireframe-building-sketch.png"
+            sizes="(min-width: 1024px) 882px, (min-width: 768px) 774px, (min-width: 640px) 648px, 522px"
+            loading="lazy"
             alt=""
             width={882}
-            height={500}
+            height={629}
             className="w-full h-auto object-contain"
           />
         </div>
@@ -356,7 +359,7 @@ export function ProblemSection() {
             {/* Set 1 */}
             <div className="carousel-marquee-group flex items-center gap-6 sm:gap-10 pr-6 sm:pr-10 shrink-0">
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
-                <img
+                <Image
                   src="/images/marquee-industrial-logistics.webp"
                   alt="Industrial Logistics and Factory Campus"
                   width={340}
@@ -367,7 +370,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
-                <img
+                <Image
                   src="/images/marquee-heavy-manufacturing.webp"
                   alt="Heavy Industrial Manufacturing Infrastructure"
                   width={360}
@@ -378,7 +381,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[290px] sm:w-[330px] md:w-[350px]">
-                <img
+                <Image
                   src="/images/marquee-precision-foundry.webp"
                   alt="Precision Foundry and High-Performance Plant"
                   width={350}
@@ -389,7 +392,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[330px] sm:w-[370px] md:w-[400px]">
-                <img
+                <Image
                   src="/images/marquee-structural-framework.webp"
                   alt="Structural Steel Factory Framework"
                   width={400}
@@ -400,7 +403,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
-                <img
+                <Image
                   src="/images/marquee-advanced-facility.webp"
                   alt="Grade-A Industrial Facility and Advanced Complex"
                   width={340}
@@ -411,7 +414,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
-                <img
+                <Image
                   src="/images/marquee-precision-assembly.webp"
                   alt="High-Precision Manufacturing Assembly"
                   width={360}
@@ -426,7 +429,7 @@ export function ProblemSection() {
             {/* Set 2 (Exact Duplicate for Infinite Loop) */}
             <div className="carousel-marquee-group flex items-center gap-6 sm:gap-10 pr-6 sm:pr-10 shrink-0" aria-hidden="true">
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
-                <img
+                <Image
                   src="/images/marquee-industrial-logistics.webp"
                   alt="Industrial Logistics and Factory Campus"
                   width={340}
@@ -437,7 +440,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
-                <img
+                <Image
                   src="/images/marquee-heavy-manufacturing.webp"
                   alt="Heavy Industrial Manufacturing Infrastructure"
                   width={360}
@@ -448,7 +451,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[290px] sm:w-[330px] md:w-[350px]">
-                <img
+                <Image
                   src="/images/marquee-precision-foundry.webp"
                   alt="Precision Foundry and High-Performance Plant"
                   width={350}
@@ -459,7 +462,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[330px] sm:w-[370px] md:w-[400px]">
-                <img
+                <Image
                   src="/images/marquee-structural-framework.webp"
                   alt="Structural Steel Factory Framework"
                   width={400}
@@ -470,7 +473,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
-                <img
+                <Image
                   src="/images/marquee-advanced-facility.webp"
                   alt="Grade-A Industrial Facility and Advanced Complex"
                   width={340}
@@ -481,7 +484,7 @@ export function ProblemSection() {
                 />
               </div>
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
-                <img
+                <Image
                   src="/images/marquee-precision-assembly.webp"
                   alt="High-Precision Manufacturing Assembly"
                   width={360}

@@ -1,13 +1,14 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 export function HeroFullscreen() {
   return (
     <section className="sticky top-0 left-0 w-full h-[75dvh] [@media(min-width:810px)]:h-[100dvh] flex flex-col justify-between bg-[#0b1419] z-[1] overflow-hidden animate-hero-curtain">
       {/* Background Media */}
       <div className="absolute inset-0 z-[1] overflow-hidden bg-[#a9cbed]">
-        <img
+        <Image
           src="/images/hero-curved-facade.jpg"
           alt="Indiabridge Capital Partners Architecture"
           width={1920}
@@ -15,6 +16,7 @@ export function HeroFullscreen() {
           loading="eager"
           decoding="async"
           fetchPriority="high"
+          sizes="(max-width: 809px) max(100vw, 134dvh), 100vw"
           className="w-full h-full object-cover object-top translate-y-[12%] [@media(min-width:810px)]:translate-y-0"
         />
         <div aria-hidden="true" className="absolute inset-x-0 top-0 h-[25%] bg-gradient-to-b from-[#a9cbed] via-[#a9cbed]/90 to-transparent [@media(min-width:810px)]:hidden" />

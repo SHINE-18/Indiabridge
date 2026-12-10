@@ -50,7 +50,7 @@ export function ReachOutSection() {
               {/* Red "Get in touch" Header */}
               <Link
                 href="/contact"
-                className="w-full h-[50px] md:h-[70px] bg-[#f9452c] text-white px-5 md:px-7 flex items-center justify-between font-semibold text-[18px] sm:text-[22px] tracking-tight hover:bg-[#e03820] transition-colors group"
+                className="w-full h-[50px] md:h-[70px] bg-[#c92e1c] text-white px-5 md:px-7 flex items-center justify-between font-semibold text-[18px] sm:text-[22px] tracking-tight hover:bg-[#af2516] transition-colors group"
               >
                 <span>Get in touch</span>
                 <svg

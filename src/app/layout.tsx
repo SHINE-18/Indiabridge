@@ -37,9 +37,7 @@ export const viewport: Viewport = {
 
 const isPreview =
   process.env.VERCEL_ENV === 'preview' ||
-  process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview' ||
-  (typeof process.env.NEXT_PUBLIC_SITE_URL === 'string' &&
-    process.env.NEXT_PUBLIC_SITE_URL.includes('.vercel.app'));
+  process.env.NEXT_PUBLIC_VERCEL_ENV === 'preview';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteFacts.urls.siteUrl),
@@ -131,12 +129,6 @@ export default function RootLayout({
       className={`${inter.variable} ${dmSans.variable} ${outfit.variable} ${jetbrainsMono.variable}`}
     >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
