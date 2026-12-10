@@ -147,39 +147,47 @@ export function DrawerNav({ isOpen, onClose }: DrawerNavProps) {
           </Link>
         </nav>
 
-        {/* Bottom Info Section (Contact + Socials) */}
+        {/* Bottom Info Section (Contact + Conditional Socials) */}
         <div className="flex flex-col gap-4 sm:gap-5 text-left shrink-0 pb-1">
           {/* Contact Info Block */}
-          <div className="flex flex-col gap-0.5">
+          <div className="flex flex-col gap-1">
             <span className="text-[#8e8e93] text-[13px] sm:text-[14px] font-normal mb-0.5">Contact</span>
             <a
               href={`mailto:${siteFacts.contact.generalEmail}`}
-              className="text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
+              className="w-fit text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
             >
               {siteFacts.contact.generalEmail}
+            </a>
+            <a
+              href={`mailto:${siteFacts.contact.partnersEmail}`}
+              className="w-fit text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
+            >
+              {siteFacts.contact.partnersEmail}
             </a>
           </div>
 
           {/* Socials Block */}
-          <div className="flex flex-col gap-0.5">
-            <span className="text-[#8e8e93] text-[13px] sm:text-[14px] font-normal mb-0.5">Socials</span>
-            <a
-              href={siteFacts.socials.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
-            >
-              LinkedIn
-            </a>
-            <a
-              href={siteFacts.socials.twitter}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
-            >
-              Twitter (X)
-            </a>
-          </div>
+          {siteFacts.features.showSocials && (
+            <div className="flex flex-col gap-0.5">
+              <span className="text-[#8e8e93] text-[13px] sm:text-[14px] font-normal mb-0.5">Socials</span>
+              <a
+                href={siteFacts.socials.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-fit text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
+              >
+                LinkedIn
+              </a>
+              <a
+                href={siteFacts.socials.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-fit text-white text-[15px] sm:text-[16px] font-normal leading-snug hover:opacity-75 transition-opacity"
+              >
+                Twitter (X)
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </div>

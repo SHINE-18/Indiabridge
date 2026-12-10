@@ -111,7 +111,9 @@ const organizationSchema = {
       availableLanguage: ['English', 'Hindi'],
     },
   ],
-  sameAs: [siteFacts.socials.linkedin, siteFacts.socials.twitter],
+  ...(siteFacts.features.showSocials
+    ? { sameAs: [siteFacts.socials.linkedin, siteFacts.socials.twitter] }
+    : {}),
 };
 
 import { ScrollRevealManager } from '@/components/layout/ScrollRevealManager';

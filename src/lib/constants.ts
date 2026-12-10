@@ -72,6 +72,8 @@ export const siteFacts = {
     showTestimonials: true,
     // Default false: gates leadership section on /about until real team photos & bios are supplied
     showLeadership: false,
+    // Default false: hides social profile links across Footer, DrawerNav, and JSON-LD until live accounts are confirmed
+    showSocials: false,
   },
 };
 
