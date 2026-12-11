@@ -1,3 +1,4 @@
+import { studies } from '@/lib/architecture';
 import { MetadataRoute } from 'next';
 import { siteFacts } from '@/lib/constants';
 
@@ -122,5 +123,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
   }
 
+  if (!siteFacts.features.showProjects) routes.push({ url: baseUrl + '/projects' });
+  for (const study of studies) routes.push({ url: baseUrl + '/projects/' + study.slug });
   return routes;
 }

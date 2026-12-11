@@ -8,7 +8,7 @@ export function ReachOutSection() {
       {/* Subtle architectural watermark in background */}
       <div className="absolute right-0 top-0 w-full sm:w-2/3 h-full opacity-15 pointer-events-none mix-blend-multiply select-none">
         <img
-          src="/images/wireframe-building-sketch.png"
+          src="/images/wireframe-building-sketch.webp"
           alt="Architectural Blueprint"
           width={1100}
           height={600}

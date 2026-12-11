@@ -69,7 +69,7 @@ export function Navbar() {
       window.removeEventListener('resize', measureThreshold);
       window.removeEventListener('scroll', onWindowScroll);
     };
-  }, []);
+  }, [pathname]);
 
   return (
     <>
@@ -96,7 +96,7 @@ export function Navbar() {
             aria-label="Indiabridge Capital Partners Home"
           >
             <img
-              src={useDarkElements ? '/images/logo-black.png' : '/images/logo-white.png'}
+              src={useDarkElements ? '/images/logo-black-compact.png' : '/images/logo-white-compact.png'}
               alt="Indiabridge Capital Partners"
               width={96}
               height={54}

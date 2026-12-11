@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { studies } from '@/lib/architecture';
 import { notFound } from 'next/navigation';
 import { siteFacts } from '@/lib/constants';
 import ProjectDetailClient, { ProjectDetail, ProjectSummary } from './ProjectDetailClient';
@@ -244,9 +245,9 @@ const ALL_PROJECTS_SUMMARY: ProjectSummary[] = [
 
 export function generateStaticParams() {
   if (!siteFacts.features.showProjects) {
-    return [];
+    return studies.map(({ slug }) => ({ slug }));
   }
-  return Object.keys(PROJECTS_DATABASE).map((slug) => ({ slug }));
+  return [...studies.map(p => p.slug), ...Object.keys(PROJECTS_DATABASE)].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -254,15 +255,8 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  if (!siteFacts.features.showProjects) {
-    return {
-      title: 'Project Case Study',
-      robots: { index: false, follow: false },
-    };
-  }
-
   const { slug } = await params;
-  const project = PROJECTS_DATABASE[slug];
+  const project = studies.find(p => p.slug === slug) ?? (siteFacts.features.showProjects ? PROJECTS_DATABASE[slug] : undefined);
 
   if (!project) {
     return {
@@ -301,18 +295,14 @@ export default async function ProjectDetailPage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  if (!siteFacts.features.showProjects) {
-    notFound();
-  }
-
   const { slug } = await params;
-  const project = PROJECTS_DATABASE[slug];
+  const project = studies.find(p => p.slug === slug) ?? (siteFacts.features.showProjects ? PROJECTS_DATABASE[slug] : undefined);
 
   if (!project) {
     notFound();
   }
 
-  const relatedProjects = ALL_PROJECTS_SUMMARY.filter((p) => p.slug !== project.slug).slice(0, 2);
+  const relatedProjects = (studies.some(p => p.slug === slug) ? studies.map(p => ({ ...p, image: p.previewImage })) : ALL_PROJECTS_SUMMARY).filter((p) => p.slug !== project.slug).slice(0, 2);
 
   return <ProjectDetailClient project={project} relatedProjects={relatedProjects} />;
 }

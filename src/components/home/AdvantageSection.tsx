@@ -21,7 +21,8 @@ export function AdvantageSection() {
           className="absolute -top-6 sm:-top-8 md:-top-40 -left-[50px] sm:-left-[90px] md:-left-[130px] lg:-left-[100px] w-[520px] sm:w-[640px] md:w-[760px] lg:w-[860px] pointer-events-none select-none opacity-[0.1] mix-blend-multiply z-0"
         >
           <img
-            src="/images/wireframe-building-sketch.png"
+            src="/images/wireframe-building-sketch.webp"
+            loading="lazy"
             alt=""
             width={860}
             height={500}
@@ -65,7 +66,8 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch.png"
+                src="/images/brand-logo-arch-compact.png"
+                loading="lazy"
                 alt=""
                 width={24}
                 height={24}
@@ -84,7 +86,8 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch.png"
+                src="/images/brand-logo-arch-compact.png"
+                loading="lazy"
                 alt=""
                 width={24}
                 height={24}
@@ -103,7 +106,8 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-[center_35%] group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch.png"
+                src="/images/brand-logo-arch-compact.png"
+                loading="lazy"
                 alt=""
                 width={24}
                 height={24}
@@ -122,7 +126,8 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch.png"
+                src="/images/brand-logo-arch-compact.png"
+                loading="lazy"
                 alt=""
                 width={24}
                 height={24}

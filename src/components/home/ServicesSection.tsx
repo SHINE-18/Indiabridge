@@ -23,6 +23,7 @@ export function ServicesSection() {
                   <Image
                     src={service.image}
                     alt=""
+                    quality={85}
                     sizes="(max-width: 551px) calc(100vw - 32px), 520px"
                     width={520}
                     height={346}

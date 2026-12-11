@@ -29,7 +29,7 @@ export default function NotFound() {
         {/* Blueprint Watermark */}
         <div className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 w-full max-w-[500px] h-[500px] opacity-[0.035] select-none">
           <img
-            src="/images/wireframe-building-sketch.png"
+            src="/images/wireframe-building-sketch.webp"
             alt="Architectural Blueprint Drawing"
             width={500}
             height={500}

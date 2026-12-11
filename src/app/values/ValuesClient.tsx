@@ -150,7 +150,7 @@ export default function ValuesClient() {
             {/* Faint Architectural Blueprint Drawing Watermark on the Left */}
             <div className="pointer-events-none absolute inset-0 z-0 flex items-start justify-start overflow-hidden" aria-hidden="true">
               <img
-                src="/images/wireframe-building-sketch.png"
+                src="/images/wireframe-building-sketch.webp"
                 alt=""
                 width={1040}
                 height={600}

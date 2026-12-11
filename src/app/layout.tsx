@@ -128,13 +128,11 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${inter.variable} ${dmSans.variable} ${outfit.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
+      <body suppressHydrationWarning>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema).replace(/</g, '\\u003c') }}
         />
-      </head>
-      <body suppressHydrationWarning>
         <PageTransitionProvider>
           <SmoothScrollProvider>
             <ScrollRevealManager />

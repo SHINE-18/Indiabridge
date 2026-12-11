@@ -76,7 +76,7 @@ export const SERVICES: ServiceItem[] = [
     title: 'Engineering and Product Localisation',
     description:
       'Turning India into a true engineering and cost advantage. We support product and process localisation tailored to Indian operating conditions, enabling faster scale-up and cost efficiency. Our work includes value engineering, cost-down programmes, engineering centre setup, workflow design, and alignment across design standards, quality systems, and PLM platforms for global manufacturing organizations.',
-    image: '/images/service-04-localization.webp',
+    image: '/images/advantage-precision-engineering.webp',
     tags: ['Value Engineering', 'Supplier Localisation', 'PLM Alignment', 'Cost-Down'],
   },
   {

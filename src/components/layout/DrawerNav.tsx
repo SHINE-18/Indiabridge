@@ -2,6 +2,7 @@
 
 import React, { useEffect } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { usePageTransition } from './PageTransitionProvider';
 import { siteFacts } from '@/lib/constants';
 
@@ -9,6 +10,15 @@ interface DrawerNavProps {
   isOpen: boolean;
   onClose: () => void;
 }
+
+const DRAWER_NAV_ITEMS = [
+  { label: 'Home', href: '/' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'Values', href: '/values' },
+  { label: 'About', href: '/about' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'Contact', href: '/contact' },
+] as const;
 
 function RollingNavText({ children }: { children: string }) {
   return (
@@ -27,12 +37,17 @@ function RollingNavText({ children }: { children: string }) {
 }
 
 export function DrawerNav({ isOpen, onClose }: DrawerNavProps) {
+  const router = useRouter();
   const { navigateTo } = usePageTransition();
 
   const handleNavClick = (e: React.MouseEvent, href: string) => {
     e.preventDefault();
     onClose();
     navigateTo(href);
+  };
+
+  const handleNavIntent = (href: string) => {
+    router.prefetch(href);
   };
 
   useEffect(() => {
@@ -102,50 +117,18 @@ export function DrawerNav({ isOpen, onClose }: DrawerNavProps) {
 
         {/* Navigation Links in One Vertical Column with Reel Scroll Hover Effect */}
         <nav className="flex flex-col gap-2.5 sm:gap-3.5 my-auto text-left py-3 sm:py-4">
-          <Link
-            href="/"
-            onClick={(e) => handleNavClick(e, '/')}
-            className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
-          >
-            <RollingNavText>Home</RollingNavText>
-          </Link>
-          {siteFacts.features.showProjects && (
+          {DRAWER_NAV_ITEMS.map(({ label, href }) => (
             <Link
-              href="/projects"
-              onClick={(e) => handleNavClick(e, '/projects')}
+              key={href}
+              href={href}
+              onClick={(e) => handleNavClick(e, href)}
+              onMouseEnter={() => handleNavIntent(href)}
+              onFocus={() => handleNavIntent(href)}
               className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
             >
-              <RollingNavText>Projects</RollingNavText>
+              <RollingNavText>{label}</RollingNavText>
             </Link>
-          )}
-          <Link
-            href="/values"
-            onClick={(e) => handleNavClick(e, '/values')}
-            className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
-          >
-            <RollingNavText>Values</RollingNavText>
-          </Link>
-          <Link
-            href="/about"
-            onClick={(e) => handleNavClick(e, '/about')}
-            className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
-          >
-            <RollingNavText>About</RollingNavText>
-          </Link>
-          <Link
-            href="/blog"
-            onClick={(e) => handleNavClick(e, '/blog')}
-            className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
-          >
-            <RollingNavText>Blog</RollingNavText>
-          </Link>
-          <Link
-            href="/contact"
-            onClick={(e) => handleNavClick(e, '/contact')}
-            className="group w-fit text-[28px] sm:text-[32px] md:text-[34px] font-normal tracking-tight text-white transition-opacity select-none leading-tight"
-          >
-            <RollingNavText>Contact</RollingNavText>
-          </Link>
+          ))}
         </nav>
 
         {/* Bottom Info Section (Contact + Conditional Socials) */}

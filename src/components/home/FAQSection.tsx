@@ -19,7 +19,8 @@ export function FAQSection() {
         className="absolute left-[-4%] sm:left-[-2%] md:left-[0%] lg:left-[2%] bottom-[-5%] w-[550px] sm:w-[700px] md:w-[850px] lg:w-[950px] pointer-events-none select-none opacity-[0.14] mix-blend-multiply z-0"
       >
         <img
-          src="/images/wireframe-building-sketch.png"
+          src="/images/wireframe-building-sketch.webp"
+          loading="lazy"
           alt=""
           width={950}
           height={600}

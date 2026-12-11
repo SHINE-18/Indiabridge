@@ -252,10 +252,10 @@ export function ProblemSection() {
           aria-hidden="true"
           className="absolute -top-6 sm:-top-10 md:-top-24 -left-[40px] sm:-left-[70px] md:-left-[100px] lg:-left-[240px] w-[522px] sm:w-[648px] md:w-[774px] lg:w-[882px] pointer-events-none select-none opacity-20 mix-blend-multiply z-0"
         >
-          <Image
-            src="/images/wireframe-building-sketch.png"
-            sizes="(min-width: 1024px) 882px, (min-width: 768px) 774px, (min-width: 640px) 648px, 522px"
+          <img
+            src="/images/wireframe-building-sketch.webp"
             loading="lazy"
+            decoding="async"
             alt=""
             width={882}
             height={629}
@@ -361,6 +361,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
                 <Image
                   src="/images/marquee-industrial-logistics.webp"
+                  quality={85}
                   alt="Industrial Logistics and Factory Campus"
                   width={340}
                   height={380}
@@ -372,6 +373,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
                 <Image
                   src="/images/marquee-heavy-manufacturing.webp"
+                  quality={85}
                   alt="Heavy Industrial Manufacturing Infrastructure"
                   width={360}
                   height={380}
@@ -383,6 +385,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[290px] sm:w-[330px] md:w-[350px]">
                 <Image
                   src="/images/marquee-precision-foundry.webp"
+                  quality={85}
                   alt="Precision Foundry and High-Performance Plant"
                   width={350}
                   height={380}
@@ -394,6 +397,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[330px] sm:w-[370px] md:w-[400px]">
                 <Image
                   src="/images/marquee-structural-framework.webp"
+                  quality={85}
                   alt="Structural Steel Factory Framework"
                   width={400}
                   height={380}
@@ -405,6 +409,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
                 <Image
                   src="/images/marquee-advanced-facility.webp"
+                  quality={85}
                   alt="Grade-A Industrial Facility and Advanced Complex"
                   width={340}
                   height={380}
@@ -416,6 +421,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
                 <Image
                   src="/images/marquee-precision-assembly.webp"
+                  quality={85}
                   alt="High-Precision Manufacturing Assembly"
                   width={360}
                   height={380}
@@ -431,6 +437,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
                 <Image
                   src="/images/marquee-industrial-logistics.webp"
+                  quality={85}
                   alt="Industrial Logistics and Factory Campus"
                   width={340}
                   height={380}
@@ -442,6 +449,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
                 <Image
                   src="/images/marquee-heavy-manufacturing.webp"
+                  quality={85}
                   alt="Heavy Industrial Manufacturing Infrastructure"
                   width={360}
                   height={380}
@@ -453,6 +461,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[290px] sm:w-[330px] md:w-[350px]">
                 <Image
                   src="/images/marquee-precision-foundry.webp"
+                  quality={85}
                   alt="Precision Foundry and High-Performance Plant"
                   width={350}
                   height={380}
@@ -464,6 +473,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[330px] sm:w-[370px] md:w-[400px]">
                 <Image
                   src="/images/marquee-structural-framework.webp"
+                  quality={85}
                   alt="Structural Steel Factory Framework"
                   width={400}
                   height={380}
@@ -475,6 +485,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[280px] sm:w-[320px] md:w-[340px]">
                 <Image
                   src="/images/marquee-advanced-facility.webp"
+                  quality={85}
                   alt="Grade-A Industrial Facility and Advanced Complex"
                   width={340}
                   height={380}
@@ -486,6 +497,7 @@ export function ProblemSection() {
               <div className="relative rounded-lg overflow-hidden shrink-0 h-[310px] sm:h-[350px] md:h-[380px] w-[300px] sm:w-[340px] md:w-[360px]">
                 <Image
                   src="/images/marquee-precision-assembly.webp"
+                  quality={85}
                   alt="High-Precision Manufacturing Assembly"
                   width={360}
                   height={380}

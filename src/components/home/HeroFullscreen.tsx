@@ -16,6 +16,7 @@ export function HeroFullscreen() {
           loading="eager"
           decoding="async"
           fetchPriority="high"
+          quality={90}
           sizes="(max-width: 809px) max(100vw, 134dvh), 100vw"
           className="w-full h-full object-cover object-top translate-y-[12%] [@media(min-width:810px)]:translate-y-0"
         />

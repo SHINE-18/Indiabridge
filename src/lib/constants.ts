@@ -92,7 +92,7 @@ export const SITE_METADATA = {
 
 export const NAV_LINKS = [
   { label: 'About', href: '/about' },
-  ...(siteFacts.features.showProjects ? [{ label: 'Projects', href: '/projects' }] : []),
+  { label: 'Projects', href: '/projects' },
   { label: 'Values', href: '/values' },
   { label: 'Perspectives', href: '/blog' },
   { label: 'Contact', href: '/contact' },

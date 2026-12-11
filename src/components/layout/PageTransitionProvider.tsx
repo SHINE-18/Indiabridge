@@ -20,48 +20,79 @@ export function PageTransitionProvider({ children }: { children: React.ReactNode
   const pathname = usePathname();
   const [phase, setPhase] = useState<'idle' | 'rising' | 'covered' | 'entering'>('idle');
   const [pageKey, setPageKey] = useState(0);
-  const targetHrefRef = useRef<string | null>(null);
+  const originPathnameRef = useRef<string | null>(null);
+  const timersRef = useRef<number[]>([]);
+  const rafRef = useRef<number | null>(null);
+
+  const clearScheduled = () => {
+    timersRef.current.forEach((id) => window.clearTimeout(id));
+    timersRef.current = [];
+    if (rafRef.current !== null) {
+      window.cancelAnimationFrame(rafRef.current);
+      rafRef.current = null;
+    }
+  };
+
+  const revealEnteredPage = () => {
+    rafRef.current = window.requestAnimationFrame(() => {
+      rafRef.current = null;
+      setPhase('entering');
+      const endId = window.setTimeout(() => {
+        setPhase('idle');
+        originPathnameRef.current = null;
+      }, 800);
+      timersRef.current.push(endId);
+    });
+  };
+
+  useEffect(() => clearScheduled, []);
 
   const navigateTo = (href: string) => {
     if (phase !== 'idle') return;
-    targetHrefRef.current = href;
+    clearScheduled();
+    originPathnameRef.current = pathname;
     setPhase('rising');
 
-    // 1. White screen rises from bottom to cover the entire viewport in 450ms
-    setTimeout(() => {
+    const cleanHref = href.split('#')[0] || '/';
+    const isSamePath = cleanHref === pathname;
+
+    // Start prefetching target route immediately while the curtain rises
+    if (!isSamePath) {
+      router.prefetch(href);
+    }
+
+    // 1. White screen rises from bottom to cover the viewport in 280ms
+    const riseId = window.setTimeout(() => {
       setPhase('covered');
       window.scrollTo(0, 0);
 
-      // If already on the target page, force re-trigger by bumping key
-      if (href === pathname || (href === '/' && pathname === '/')) {
+      if (isSamePath) {
         setPageKey((k) => k + 1);
-        setTimeout(() => {
-          setPhase('entering');
-          setTimeout(() => {
-            setPhase('idle');
-            targetHrefRef.current = null;
-          }, 1200);
-        }, 50);
+        revealEnteredPage();
       } else {
         router.push(href);
+        // Safety fallback so an aborted/unchanged route never leaves the curtain stuck
+        const fallbackId = window.setTimeout(() => {
+          setPhase('idle');
+          originPathnameRef.current = null;
+        }, 5000);
+        timersRef.current.push(fallbackId);
       }
-    }, 450);
+    }, 280);
+    timersRef.current.push(riseId);
   };
 
-  // 2. When pathname changes after router.push:
+  // 2. Only reveal AFTER pathname actually switches away from the origin route
   useEffect(() => {
-    if (phase === 'covered') {
+    if (
+      phase === 'covered' &&
+      originPathnameRef.current !== null &&
+      pathname !== originPathnameRef.current
+    ) {
+      clearScheduled();
       window.scrollTo(0, 0);
       setPageKey((k) => k + 1);
-      const timer = setTimeout(() => {
-        setPhase('entering');
-        const endTimer = setTimeout(() => {
-          setPhase('idle');
-          targetHrefRef.current = null;
-        }, 1200);
-        return () => clearTimeout(endTimer);
-      }, 50);
-      return () => clearTimeout(timer);
+      revealEnteredPage();
     }
   }, [pathname, phase]);
 
@@ -85,7 +116,7 @@ export function PageTransitionProvider({ children }: { children: React.ReactNode
         aria-hidden="true"
         className={`fixed inset-0 pointer-events-none will-change-transform bg-white ${
           phase === 'rising'
-            ? 'z-[250] translate-y-0 transition-transform duration-[450ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
+            ? 'z-[250] translate-y-0 transition-transform duration-[280ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
             : phase === 'covered'
             ? 'z-[250] translate-y-0'
             : phase === 'entering'

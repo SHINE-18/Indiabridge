@@ -70,7 +70,7 @@ export default function ProjectsClient() {
     navigateTo(href);
   };
   return (
-    <>
+    <div className="animate-project-page-rise motion-reduce:!animate-none">
       <main className="relative bg-white overflow-x-clip text-[#101012]">
         {/* ========================================================= */}
         {/* OPENING HERO + PROJECT SHOWCASE ON WHITE CANVAS           */}
@@ -89,7 +89,7 @@ export default function ProjectsClient() {
           <div className="pointer-events-none absolute inset-0 z-[1] flex items-start justify-center overflow-hidden" aria-hidden="true">
             <div className="relative w-full max-w-[1240px] h-full flex items-start justify-start pt-16 sm:pt-24">
               <img
-                src="/images/wireframe-building-sketch.png"
+                src="/images/wireframe-building-sketch.webp"
                 alt=""
                 width={1080}
                 height={600}
@@ -103,14 +103,14 @@ export default function ProjectsClient() {
             {/* 1. Header Typography Block */}
             <div className="flex flex-col items-center justify-center text-center pb-16 sm:pb-24 md:pb-32">
               {/* Red Circular Indicator + "Case Studies" */}
-              <div className="inline-flex items-center text-xs font-mono uppercase tracking-[0.2em] text-[#111112]/75 mb-5 sm:mb-7 select-none animate-hero-headline">
+              <div className="inline-flex items-center text-xs font-mono uppercase tracking-[0.2em] text-[#111112]/75 mb-5 sm:mb-7 select-none animate-project-headline motion-reduce:!animate-none">
                 <span className="indicator-dot" />
                 <span>Case Studies</span>
               </div>
 
               {/* Main Headline */}
               <h1
-                className="text-black font-semibold text-center tracking-[-0.04em] sm:tracking-[-0.045em] leading-[1.04] sm:leading-[1.02] text-[clamp(2.5rem,6.8vw,88px)] max-w-4xl mb-6 sm:mb-8 animate-hero-headline select-none [backface-visibility:hidden]"
+                className="text-black font-semibold text-center tracking-[-0.04em] sm:tracking-[-0.045em] leading-[1.04] sm:leading-[1.02] text-[clamp(2.5rem,6.8vw,88px)] max-w-4xl mb-6 sm:mb-8 animate-project-headline motion-reduce:!animate-none select-none [backface-visibility:hidden]"
                 style={{
                   fontFamily: 'var(--font-inter), sans-serif',
                   fontFeatureSettings: "'cv05' on, 'cv11' on",
@@ -121,13 +121,13 @@ export default function ProjectsClient() {
               </h1>
 
               {/* Supporting Text */}
-              <p className="text-[#55555e] text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-2xl mx-auto animate-hero-pitch">
+              <p className="text-[#55555e] text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-2xl mx-auto animate-project-pitch motion-reduce:!animate-none">
                 We plan, coordinate, and execute specialized industrial manufacturing plants rooted in technical precision, capital governance, and operational stability across India.
               </p>
             </div>
 
             {/* 2. Project Cards Grid (2 Columns, Rounded Images, Exact Badges) */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-12 sm:gap-y-18 lg:gap-y-24">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-12 sm:gap-y-18 lg:gap-y-24 animate-project-grid motion-reduce:!animate-none">
               {PROJECTS.map((project, idx) => (
                 <Link
                   key={project.id}
@@ -182,6 +182,6 @@ export default function ProjectsClient() {
       {/* INFORMATION AND CONTACT AREA (FOOTER)                     */}
       {/* ========================================================= */}
       <Footer />
-    </>
+    </div>
   );
 }
