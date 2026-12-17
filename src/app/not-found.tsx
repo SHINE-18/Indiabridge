@@ -60,7 +60,7 @@ export default function NotFound() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#55555e] max-w-xl leading-relaxed mb-10">
-            The page or project you are searching for has been moved, archived, or is temporarily unavailable within the execution platform.
+            The page you are searching for has been moved, archived, or is temporarily unavailable within the execution platform.
           </p>
 
           {/* Action Navigation Buttons */}
@@ -71,13 +71,6 @@ export default function NotFound() {
               className="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-[#111112] text-white text-sm font-medium hover:bg-black transition-all hover:scale-[1.02] active:scale-95 shadow-sm"
             >
               Return to Home
-            </Link>
-            <Link
-              href="/projects"
-              onClick={(e) => handleLinkClick(e, '/projects')}
-              className="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-white text-[#111112] border border-black/15 text-sm font-medium hover:bg-black/[0.03] transition-all hover:scale-[1.02] active:scale-95"
-            >
-              Explore Projects
             </Link>
             <Link
               href="/contact"

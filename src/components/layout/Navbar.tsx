@@ -15,7 +15,7 @@ export function Navbar() {
   const [isHidden, setIsHidden] = useState(false);
 
   // Pages with a bright white opening hero require black logo and dark menu text from the top
-  const isWhiteHero = pathname === '/projects' || pathname === '/blog';
+  const isWhiteHero = pathname === '/blog';
   const useDarkElements = isScrolled || isWhiteHero;
 
   useEffect(() => {

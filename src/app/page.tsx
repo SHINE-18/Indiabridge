@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { HeroFullscreen } from '@/components/home/HeroFullscreen';
+import { BaseFramework } from '@/components/home/BaseFramework';
 import { ProblemSection } from '@/components/home/ProblemSection';
 import { SolutionSection } from '@/components/home/SolutionSection';
 import { ServicesSection } from '@/components/home/ServicesSection';
@@ -77,6 +78,7 @@ export default function HomePage() {
         <div className="content-curtain" id="contentCurtain">
           <ProblemSection />
           <SolutionSection />
+          <BaseFramework />
           <ServicesSection />
           <AdvantageSection />
           <EngagementSection />

@@ -13,7 +13,6 @@ interface DrawerNavProps {
 
 const DRAWER_NAV_ITEMS = [
   { label: 'Home', href: '/' },
-  { label: 'Projects', href: '/projects' },
   { label: 'Values', href: '/values' },
   { label: 'About', href: '/about' },
   { label: 'Blog', href: '/blog' },

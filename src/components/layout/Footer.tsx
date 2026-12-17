@@ -32,7 +32,7 @@ const FOOTER_SOCIAL_LINKS = [
   { label: 'Twitter (X)', href: siteFacts.socials.twitter },
 ] as const;
 
-export function Footer({ projectsIndex = false }: { projectsIndex?: boolean }) {
+export function Footer() {
   const { navigateTo } = usePageTransition();
 
   const handleLinkClick = (e: React.MouseEvent, href: string) => {
@@ -52,7 +52,7 @@ export function Footer({ projectsIndex = false }: { projectsIndex?: boolean }) {
     >
       <div className="w-full max-w-page-frame mx-auto px-page flex flex-col justify-between flex-1 relative z-10">
         {/* Top 3-Column Grid with Full-Height Connecting Vertical Hairline Dividers */}
-        <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[33%_35.5%_1fr] border-b border-white/10 flex-1 ${projectsIndex ? 'max-[1199px]:!flex max-[1199px]:flex-col max-[1199px]:[&>div]:!border-r-0 max-[1199px]:[&>div]:!px-0 max-[1199px]:[&>div+div]:border-t' : ''}`}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[33%_35.5%_1fr] border-b border-white/10 flex-1">
           {/* Part 1: Bio & Vision */}
           <div className="flex flex-col justify-start gap-6 sm:gap-8 pr-6 md:pr-10 lg:pr-14 pt-5 sm:pt-6 md:pt-7 lg:pt-8 pb-7 sm:pb-9 md:pb-11 lg:pb-12 border-b md:border-b-0 md:col-span-2 lg:col-span-1 md:border-b lg:border-b-0 md:border-r-0 lg:border-r border-white/10">
             <p className="text-white/60 text-[15px] sm:text-[16px] lg:text-[17px] leading-[1.65] font-normal max-w-md">
@@ -116,7 +116,7 @@ export function Footer({ projectsIndex = false }: { projectsIndex?: boolean }) {
               </div>
             )}
 
-            {(projectsIndex || siteFacts.features.showSocials) && (
+            {siteFacts.features.showSocials && (
               <div>
                 <div className="text-[13px] sm:text-[14px] lg:text-[15px] font-normal tracking-[-0.01em] text-white/50 mb-2.5 sm:mb-3">
                   Follow our socials
@@ -151,13 +151,6 @@ export function Footer({ projectsIndex = false }: { projectsIndex?: boolean }) {
                   className="group w-fit inline-block hover:text-white/80 transition-colors"
                 >
                   <RollingText>Home</RollingText>
-                </Link>
-                <Link
-                  href="/projects"
-                  onClick={(e) => handleLinkClick(e, '/projects')}
-                  className="group w-fit inline-block hover:text-white/80 transition-colors"
-                >
-                  <RollingText>Projects</RollingText>
                 </Link>
                 <Link
                   href="/values"

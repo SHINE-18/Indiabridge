@@ -1,4 +1,3 @@
-import { studies } from '@/lib/architecture';
 import { MetadataRoute } from 'next';
 import { siteFacts } from '@/lib/constants';
 
@@ -81,49 +80,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Only include /projects and detail pages if the feature is explicitly enabled
-  if (siteFacts.features.showProjects) {
-    routes.push(
-      {
-        url: `${baseUrl}/projects`,
-        lastModified: now,
-        changeFrequency: 'weekly',
-        priority: 0.95,
-      },
-      {
-        url: `${baseUrl}/projects/strong-policy-incentive`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.85,
-      },
-      {
-        url: `${baseUrl}/projects/northbridge-townhouse`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.85,
-      },
-      {
-        url: `${baseUrl}/projects/willowbank-penthouse`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.85,
-      },
-      {
-        url: `${baseUrl}/projects/seaside-cliff-residence`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.85,
-      },
-      {
-        url: `${baseUrl}/projects/the-grove-workspace`,
-        lastModified: now,
-        changeFrequency: 'monthly',
-        priority: 0.85,
-      }
-    );
-  }
-
-  if (!siteFacts.features.showProjects) routes.push({ url: baseUrl + '/projects' });
-  for (const study of studies) routes.push({ url: baseUrl + '/projects/' + study.slug });
   return routes;
 }

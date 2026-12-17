@@ -66,8 +66,6 @@ export const siteFacts = {
   },
   features: {
     // Feature gating per audit rules:
-    // Default false: hides /projects and detail pages from nav, footer, sitemap, and renders 404 until real case studies arrive
-    showProjects: false,
     // Default false: gates testimonial slider until client provides written permission and real verified clients
     showTestimonials: true,
     // Default false: gates leadership section on /about until real team photos & bios are supplied
@@ -92,7 +90,6 @@ export const SITE_METADATA = {
 
 export const NAV_LINKS = [
   { label: 'About', href: '/about' },
-  { label: 'Projects', href: '/projects' },
   { label: 'Values', href: '/values' },
   { label: 'Perspectives', href: '/blog' },
   { label: 'Contact', href: '/contact' },
