@@ -1,0 +1,22 @@
+{
+  "bridge": {
+    "mobile": "/images/hero/bridge-mobile-d42d8d04f0.webp",
+    "desktop": "/images/hero/bridge-desktop-d2102063c1.webp",
+    "wide": "/images/hero/bridge-wide-ce4cbd491a.webp"
+  },
+  "planning": {
+    "mobile": "/images/hero/planning-mobile-d0e89c26dd.webp",
+    "desktop": "/images/hero/planning-desktop-978a7742d9.webp",
+    "wide": "/images/hero/planning-wide-d5c800e3db.webp"
+  },
+  "facade": {
+    "mobile": "/images/hero/facade-mobile-3fc4d71ce1.webp",
+    "desktop": "/images/hero/facade-desktop-c0abeaefad.webp",
+    "wide": "/images/hero/facade-desktop-c0abeaefad.webp"
+  },
+  "partnership": {
+    "mobile": "/images/hero/partnership-mobile-7ce566c275.webp",
+    "desktop": "/images/hero/partnership-desktop-c92ccd3f33.webp",
+    "wide": "/images/hero/partnership-wide-33816abf81.webp"
+  }
+}

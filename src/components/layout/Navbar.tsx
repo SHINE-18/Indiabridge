@@ -14,8 +14,7 @@ export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isHidden, setIsHidden] = useState(false);
 
-  // Pages with a bright white opening hero require black logo and dark menu text from the top
-  const isWhiteHero = pathname === '/blog';
+  const isWhiteHero = ['/blog', '/privacy', '/terms'].includes(pathname);
   const useDarkElements = isScrolled || isWhiteHero;
 
   useEffect(() => {
@@ -92,15 +91,15 @@ export function Navbar() {
               e.preventDefault();
               navigateTo('/');
             }}
-            className="inline-flex items-center relative z-10 select-none group h-[38px] sm:h-[54px] w-[64px] sm:w-[96px] overflow-hidden"
-            aria-label="Indiabridge Capital Partners Home"
+            className="inline-flex items-center relative z-10 select-none py-3"
+            aria-label="Base in India home"
           >
             <img
-              src={useDarkElements ? '/images/logo-black-compact.png' : '/images/logo-white-compact.png'}
-              alt="Indiabridge Capital Partners"
-              width={96}
-              height={54}
-              className="w-full h-full object-contain scale-[1.38] sm:scale-[1.75] transition-all duration-300"
+              src={`/images/Base-in-India-01-Brand-Kit/Base-in-India-01-${useDarkElements ? 'Navy' : 'White'}.svg`}
+              alt="Base in India"
+              width={354}
+              height={154}
+              className="h-auto w-[120px] framer-tablet:w-[135px] framer-desktop:w-[150px] framer-ultrawide:w-[160px]"
             />
           </Link>
 

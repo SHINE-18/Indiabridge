@@ -50,8 +50,8 @@ export const metadata: Metadata = {
   },
   description: siteFacts.brand.description,
   icons: {
-    icon: '/favicon.png',
-    apple: '/favicon.png',
+    icon: '/base-in-india.svg',
+    apple: '/base-in-india-apple.png',
   },
   openGraph: {
     type: 'website',
@@ -92,7 +92,7 @@ const organizationSchema = {
   name: siteFacts.brand.name,
   legalName: siteFacts.brand.legalName,
   url: siteFacts.urls.siteUrl,
-  logo: `${siteFacts.urls.siteUrl}/favicon.png`,
+  logo: `${siteFacts.urls.siteUrl}/images/Base-in-India-01-Brand-Kit/Base-in-India-01-Navy.png`,
   description: siteFacts.brand.description,
   address: {
     '@type': 'PostalAddress',

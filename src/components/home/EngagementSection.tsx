@@ -50,24 +50,26 @@ export function EngagementSection() {
       </div>
 
       {/* ================= FULL SCREEN-WIDTH IMAGE BANNER (Edge-to-edge, unconstrained by container clamp) ================= */}
-      <div className="relative w-full overflow-hidden reveal-on-scroll">
+      <div id="engagement-team" className="relative w-full scroll-mt-24 overflow-hidden reveal-on-scroll">
         <div className="w-full h-[320px] sm:h-[400px] md:h-[460px] lg:h-[600px] bg-surface-subtle">
           <img
-            src="/images/engagementmodal.webp"
-            alt="Senior Boardroom Leadership in Session"
-            width={1920}
-            height={600}
+            src="/images/engagement-team.webp"
+            srcSet="/images/engagement-team-mobile.webp 1080w, /images/engagement-team.webp 2560w"
+            sizes="100vw"
+            alt="Business professionals reviewing documents and a tablet together"
+            width={2560}
+            height={1600}
             loading="lazy"
-            className="w-full h-full object-cover object-[center_45%]"
+            className="w-full h-full object-cover object-[72%_5%]"
           />
         </div>
 
-        {/* Floating More About Us Button */}
+        {/* Keep the contact link over the open floor on the left. */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="w-full h-full max-w-page-frame mx-auto relative">
             <Link
               href="/contact"
-              className="absolute bottom-6 right-page md:bottom-10 pointer-events-auto inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-white text-ink-primary font-medium text-sm md:text-base shadow-elevated hover:bg-surface-subtle hover:scale-105 transition-all duration-200 cursor-pointer"
+              className="absolute bottom-6 left-page md:bottom-10 pointer-events-auto inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-white text-ink-primary font-medium text-sm md:text-base shadow-elevated hover:bg-surface-subtle hover:scale-105 transition-all duration-200 cursor-pointer"
             >
               <span>Discuss Engagement Models</span>
               <span className="text-lg leading-none">↳</span>

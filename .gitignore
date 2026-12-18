@@ -55,3 +55,6 @@ desktop.ini
 *.njsproj
 *.sln
 *.sw?
+
+# Local source photos for scripts/optimize-hero.mjs
+/hero-originals/
