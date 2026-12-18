@@ -35,7 +35,7 @@ export function ReachOutSection() {
         <div className="w-full h-[380px] sm:h-[460px] md:h-[540px] overflow-hidden">
           <img
             src="/images/reach-out-team-banner.webp"
-            alt="Indiabridge Team Ready to Execute"
+            alt="Base in India Team Ready to Execute"
             width={1920}
             height={540}
             loading="lazy"
@@ -84,10 +84,10 @@ export function ReachOutSection() {
                     <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
                   </svg>
                   <a
-                    href="mailto:inquiries@indiabridgecp.com"
+                    href={`mailto:${siteFacts.contact.generalEmail}`}
                     className="block text-[15px] sm:text-[17px] text-neutral-900 font-normal hover:text-[#f9452c] transition-colors leading-tight break-all"
                   >
-                    inquiries@indiabridgecp.com
+                    {siteFacts.contact.generalEmail}
                   </a>
                 </div>
 

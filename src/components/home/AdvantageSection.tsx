@@ -47,7 +47,7 @@ export function AdvantageSection() {
                 Most advisory firms stop at strategy.<br />
                 Most EPCs stop at construction.<br /><br />
                 <strong className="text-ink-secondary font-normal">
-                  Indiabridge remains hands-on through operational ramp-up.
+                  Base in India remains hands-on through operational ramp-up.
                 </strong>
               </p>
             </div>
@@ -66,7 +66,7 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-[center_20%] group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch-compact.png"
+                src="/base-in-india.svg"
                 loading="lazy"
                 alt=""
                 width={24}
@@ -86,7 +86,7 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch-compact.png"
+                src="/base-in-india.svg"
                 loading="lazy"
                 alt=""
                 width={24}
@@ -106,7 +106,7 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-[center_35%] group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch-compact.png"
+                src="/base-in-india.svg"
                 loading="lazy"
                 alt=""
                 width={24}
@@ -126,7 +126,7 @@ export function AdvantageSection() {
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
               />
               <img
-                src="/images/brand-logo-arch-compact.png"
+                src="/base-in-india.svg"
                 loading="lazy"
                 alt=""
                 width={24}

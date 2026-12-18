@@ -66,7 +66,7 @@ export default function ValuesClient() {
           <div className="absolute inset-0 z-[1] overflow-hidden">
             <img
               src="/images/values.webp"
-              alt="Indiabridge Industrial Operations and Core Values"
+              alt="Base in India Industrial Operations and Core Values"
               width={1920}
               height={1080}
               loading="eager"

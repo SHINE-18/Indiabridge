@@ -47,7 +47,7 @@ const articlesDatabase: Record<string, ArticleData> = {
     bodyParagraphs: [
       'EPC contractors and machinery OEMs define commissioning as running standard test parts without catastrophic failure. Once sign-off forms are completed, vendor teams depart, leaving plant operators to face live industrial turbulence alone.',
       'The gap between technical commissioning and commercial production stability is where millions in working capital disappear through scrap rates, cycle time delays, and tooling wear.',
-      'Indiabridge bridges this exact gap by remaining accountable on the ground through ramp-up and operational stabilisation until targeted unit economics are secured.',
+      'Base in India closes this gap by remaining accountable on the ground through ramp-up and operational stabilisation until targeted unit economics are secured.',
     ],
   },
   'everyone-advises-no-one-owns': {
@@ -61,7 +61,7 @@ const articlesDatabase: Record<string, ArticleData> = {
     bodyParagraphs: [
       'When contractors fail to mobilise or statutory permits hit administrative bottlenecks, theoretical advice offers zero protection to capital.',
       'Execution risk is resolved on the ground through daily site coordination, direct vendor negotiations, and uncompromising quality discipline.',
-      'Indiabridge exists to eliminate this advisory void by providing hands-on ownership and operational leadership until facilities yield reliable output.',
+      'Base in India exists to eliminate this advisory void by providing hands-on ownership and operational leadership until facilities yield reliable output.',
     ],
   },
   'india-punishes-assumptions': {
@@ -116,7 +116,7 @@ export async function generateMetadata({
   if (!article) {
     return {
       title: 'Perspective Article',
-      description: 'Industrial insight and perspective by Indiabridge.',
+      description: 'Industrial insight and perspective by Base in India.',
     };
   }
 

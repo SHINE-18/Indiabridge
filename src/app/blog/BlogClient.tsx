@@ -31,7 +31,7 @@ export const blogArticles: BlogArticle[] = [
     paragraphs: [
       'In international manufacturing entries, project milestones are overwhelmingly indexed to physical milestones: land acquisition, slab casting, structural roof erection, and machine installation. When the handover ribbon is cut, boards frequently assume execution risk has dropped to zero.',
       'In reality, the most volatile period of any India industrial project begins the morning after handover. Vendor qualification bottlenecks, micro-voltage stability, local quality compliance discrepancies, and supervisory capability gaps routinely delay target cycle times by 6 to 18 months.',
-      'Indiabridge prevents this by enforcing operational readiness workstreams twelve months before civil completion, embedding local operating cadence, supply chain validation, and plant leadership on the ground from day one.',
+      'Base in India prevents this by enforcing operational readiness workstreams twelve months before civil completion, embedding local operating cadence, supply chain validation, and plant leadership on the ground from day one.',
     ],
   },
   {
@@ -63,7 +63,7 @@ export const blogArticles: BlogArticle[] = [
     paragraphs: [
       'EPC contractors and machinery OEMs define commissioning as running standard test parts without catastrophic equipment stoppage. Once test parameters are logged, vendor warranties start ticking, leaving the operator to deal with real-world production turbulence.',
       'The gap between technical commissioning and commercial production stability is where millions of dollars in working capital are burned. Raw material variations, tooling wear, shift-to-shift operator discipline, and maintenance protocols determine whether a plant yields profit or cash bleed.',
-      'Indiabridge bridges this exact gap by remaining engaged through full ramp-up and stabilisation, holding joint accountability until plant operations perform reliably and predictably.',
+      'Base in India closes this gap by remaining engaged through full ramp-up and stabilisation, holding joint accountability until plant operations perform reliably and predictably.',
     ],
   },
   {

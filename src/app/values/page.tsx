@@ -5,14 +5,14 @@ import ValuesClient from './ValuesClient';
 export const metadata: Metadata = {
   title: 'Our Values — Grounded Execution',
   description:
-    'Explore the core principles guiding Indiabridge: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
+    'Explore the core principles guiding Base in India: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
   alternates: {
     canonical: `${siteFacts.urls.siteUrl}/values`,
   },
   openGraph: {
     title: `Our Values — Grounded Execution | ${siteFacts.brand.name}`,
     description:
-      'Explore the core principles guiding Indiabridge: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
+      'Explore the core principles guiding Base in India: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
     url: `${siteFacts.urls.siteUrl}/values`,
     siteName: siteFacts.brand.name,
     locale: 'en_IN',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `Our Values — Grounded Execution | ${siteFacts.brand.name}`,
     description:
-      'Explore the core principles guiding Indiabridge: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
+      'Explore the core principles guiding Base in India: grounded decision-making, outcome ownership, capital discipline, and strategic alignment.',
     images: [siteFacts.urls.ogImage],
   },
 };

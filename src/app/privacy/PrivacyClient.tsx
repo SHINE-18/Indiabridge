@@ -37,7 +37,7 @@ export function PrivacyClient() {
                   [DRAFT: For Legal Review Only]
                 </h2>
                 <p className="text-xs sm:text-sm text-[#44444e] leading-relaxed">
-                  This document is an operational policy draft prepared for Indiabridge Capital Partners. It outlines data processing standards in accordance with India&apos;s Digital Personal Data Protection Act, 2023 (DPDP Act) and the UK General Data Protection Regulation (UK GDPR). This policy must be formally reviewed, approved, and registered by qualified legal counsel in India and the United Kingdom prior to formal commercial launch.
+                  This document is an operational policy draft prepared for Base in India. It outlines data processing standards in accordance with India&apos;s Digital Personal Data Protection Act, 2023 (DPDP Act) and the UK General Data Protection Regulation (UK GDPR). This policy must be formally reviewed, approved, and registered by qualified legal counsel in India and the United Kingdom prior to formal commercial launch.
                 </p>
               </div>
             </div>
@@ -51,7 +51,7 @@ export function PrivacyClient() {
                 1. Overview and Data Controller
               </h2>
               <p>
-                Indiabridge Capital Partners (&ldquo;Indiabridge&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates an industrial advisory and execution platform facilitating manufacturing investments, factory build-outs, and operational stabilisation across India.
+                Base in India (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates an industrial advisory and execution platform facilitating manufacturing investments, factory build-outs, and operational stabilisation across India.
               </p>
               <p>
                 For the purposes of applicable data protection legislation, the primary data fiduciary/controller for commercial enquiries submitted through this website is:
@@ -121,7 +121,7 @@ export function PrivacyClient() {
                 5. Cross-Border Data Transfers
               </h2>
               <p>
-                Because Indiabridge coordinates engagements between multinational headquarters (in Europe, North America, and East Asia) and Indian manufacturing sites, enquiry data may be transferred to and accessed by authorized personnel located in India and the United Kingdom.
+                Because Base in India coordinates engagements between multinational headquarters (in Europe, North America, and East Asia) and Indian manufacturing sites, enquiry data may be transferred to and accessed by authorized personnel located in India and the United Kingdom.
               </p>
               <p>
                 All cross-border transfers are conducted under industry-standard technical encryption (TLS 1.3) and strict organizational confidentiality obligations, adhering to the requirements of the DPDP Act 2023 and UK International Data Transfer Agreements (IDTAs).

@@ -69,7 +69,7 @@ export function HeroFullscreen() {
   }
 
   return (
-    <section ref={hero} aria-label="Indiabridge Capital Partners" aria-roledescription="carousel"
+    <section ref={hero} aria-label="Base in India" aria-roledescription="carousel"
       className="sticky top-0 z-[1] flex min-h-[max(75svh,30rem)] flex-col justify-end overflow-hidden bg-[#0b1419] text-white [@media(min-width:810px)]:min-h-[max(100svh,32rem)]">
       {slides.map(([image, , , position], i) => {
         const next = playing && visible && activeReady && i === (active + 1) % slides.length;
@@ -91,13 +91,13 @@ export function HeroFullscreen() {
         <div className="col-start-2 border-x border-white/15" />
       </div>
       <div className="relative mx-auto w-full max-w-[1700px] px-page pb-8 pt-28 [@media(min-width:810px)]:pb-16">
-        <h1 className="sr-only">Indiabridge Capital Partners</h1>
+        <h1 className="sr-only">Base in India</h1>
         <div aria-live={playing ? 'off' : 'polite'} className="grid">
           {slides.map(([image, title, subtitle], i) => (
             <div key={image.desktop} aria-hidden={displayed !== i}
               className={`col-start-1 row-start-1 self-end transition-opacity duration-500 motion-reduce:transition-none ${displayed === i ? 'opacity-100 delay-500 motion-reduce:delay-0' : 'pointer-events-none opacity-0'}`}>
               <div aria-hidden="true" className="mb-6 flex items-center gap-3 text-xs font-medium uppercase tracking-[0.14em] [@media(min-width:810px)]:text-base">
-                <span className="size-2.5 rounded-full bg-accent" />Indiabridge Capital Partners
+                <span className="size-2.5 rounded-full bg-accent" />Base in India
               </div>
               <h2 className="text-balance text-[clamp(2rem,9.1vw,2.75rem)] font-medium leading-none tracking-[-0.05em] [backface-visibility:hidden] [@media(min-width:810px)]:text-[clamp(2.75rem,6vw,5.875rem)]">{title}</h2>
               <p className="mt-4 max-w-3xl text-balance text-lg leading-snug [@media(min-width:810px)]:text-2xl">{subtitle}</p>

@@ -1,27 +1,27 @@
 // ============================================================================
 // SITE FACTS — Single Source of Truth for Business Facts & Configuration
-// Indiabridge Capital Partners
+// Base in India
 // ============================================================================
 
 export const siteFacts = {
   brand: {
-    name: 'Indiabridge Capital Partners',
-    shortName: 'Indiabridge',
-    legalName: 'Indiabridge Capital Partners', // TODO(client): confirm exact registered corporate entity name
+    name: 'Base in India',
+    shortName: 'Base in India',
+    legalName: 'Base in India', // TODO(client): confirm exact registered corporate entity name
     tagline: 'Industrial Entry & Execution Platform for Global Manufacturing',
     description:
-      'Indiabridge partners with global manufacturers to establish, build, and scale industrial operations in India with hands-on execution.',
+      'Base in India partners with global manufacturers to establish, build, and scale industrial operations in India with hands-on execution.',
   },
   urls: {
-    // Production domain; falls back to indiabridge.com if not configured in environment
-    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://indiabridge.com',
+    // Production domain; falls back to baseinindia.com if not configured in environment
+    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://baseinindia.com',
     ogImage: '/images/marquee-industrial-logistics.webp', // High-resolution 1200x630 industrial asset
   },
   contact: {
     // TODO(client): confirm primary general email mailbox
-    generalEmail: 'inquiries@indiabridgecp.com',
+    generalEmail: 'inquiries@baseinindia.com',
     // TODO(client): confirm dedicated mandates / executive email mailbox
-    partnersEmail: 'partners@indiabridgecp.com',
+    partnersEmail: 'partners@baseinindia.com',
   },
   addresses: {
     // Confirmed India Operations Headquarters
@@ -53,8 +53,8 @@ export const siteFacts = {
     copyrightYear: 2026,
   },
   socials: {
-    linkedin: 'https://linkedin.com/company/indiabridge-capital-partners',
-    twitter: 'https://x.com/indiabridgecp',
+    linkedin: '',
+    twitter: '',
   },
   stats: {
     // TODO(client): confirm exact years of industrial execution experience

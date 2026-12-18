@@ -422,7 +422,7 @@ export function ContactForm() {
             </div>
             <h3 className="text-2xl font-medium text-[#111112] mb-3">Enquiry Dispatched</h3>
             <p className="text-sm text-[#55555e] leading-relaxed mb-8">
-              Thank you for reaching out. An Indiabridge industrial practice partner will review your project details and respond within one business day.
+              Thank you for reaching out. A Base in India industrial practice partner will review your project details and respond within one business day.
             </p>
             <button
               className="w-full py-3.5 rounded-full bg-[#111112] hover:bg-black text-white font-medium text-sm transition-colors cursor-pointer"

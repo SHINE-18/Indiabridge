@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   title: {
-    default: 'Indiabridge Capital Partners | India Manufacturing Execution',
+    default: 'Base in India | India Manufacturing Execution',
     template: `%s | ${siteFacts.brand.name}`,
   },
   description: siteFacts.brand.description,
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: siteFacts.urls.siteUrl,
-    title: 'Indiabridge Capital Partners | India Manufacturing Execution',
+    title: 'Base in India | India Manufacturing Execution',
     description: siteFacts.brand.description,
     siteName: siteFacts.brand.name,
     images: [
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Indiabridge Capital Partners | India Manufacturing Execution',
+    title: 'Base in India | India Manufacturing Execution',
     description: siteFacts.brand.description,
     images: [siteFacts.urls.ogImage],
   },

@@ -18,16 +18,16 @@ import { siteFacts } from '@/lib/constants';
 import { FAQ_ITEMS } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'Indiabridge Capital Partners | India Manufacturing Entry & Execution',
+  title: { absolute: 'Base in India | India Manufacturing Entry & Execution' },
   description:
-    'Indiabridge partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
+    'Base in India partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Indiabridge Capital Partners | India Manufacturing Entry & Execution',
+    title: 'Base in India | India Manufacturing Entry & Execution',
     description:
-      'Indiabridge partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
+      'Base in India partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
     url: siteFacts.urls.siteUrl,
     type: 'website',
     locale: 'en_IN',
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Indiabridge Capital Partners | India Manufacturing Entry & Execution',
+    title: 'Base in India | India Manufacturing Entry & Execution',
     description:
-      'Indiabridge partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
+      'Base in India partners with global manufacturers to establish, build, and scale industrial plants across India with hands-on execution.',
     images: [siteFacts.urls.ogImage],
   },
 };

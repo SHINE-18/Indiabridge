@@ -78,7 +78,7 @@ export default function AboutClient() {
           <div className="absolute inset-0 z-[1] overflow-hidden">
             <img
               src="/images/about-hero-worker.jpg"
-              alt="Indiabridge Industrial Operations and Factory Execution"
+              alt="Base in India Industrial Operations and Factory Execution"
               width={1920}
               height={1080}
               loading="eager"
@@ -153,7 +153,7 @@ export default function AboutClient() {
                 fontFeatureSettings: "'cv05' on, 'cv11' on",
               }}
             >
-              About Indiabridge
+              About Base in India
             </h1>
           </div>
         </section>
@@ -203,7 +203,7 @@ export default function AboutClient() {
 
                   <div className="space-y-6 text-base sm:text-lg text-[#55555e] leading-relaxed max-w-2xl">
                     <p>
-                      Indiabridge Capital Partners is a global industrial advisory and execution firm focused on helping manufacturers establish, build, and scale operations in India.
+                      Base in India is a global industrial advisory and execution firm focused on helping manufacturers establish, build, and scale operations in India.
                     </p>
                     <p>
                       We work with boards, operators, and investors who understand that India is not a low-cost experiment, but a long-term manufacturing platform that demands disciplined planning and hands-on execution.

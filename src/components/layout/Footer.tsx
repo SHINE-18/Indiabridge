@@ -208,7 +208,7 @@ export function Footer() {
           />
           <div className="min-w-0 [container-type:inline-size]">
             <p
-              className="framer-text w-full text-center text-[clamp(1.5rem,15.5cqi,232px)] [@media(min-width:1200px)]:text-[clamp(1.5rem,16.8cqi,270px)] font-semibold text-white select-none whitespace-nowrap !leading-[0.84] tracking-[-0.055em] pb-[0.02em] [backface-visibility:hidden]"
+              className="framer-text w-full text-center text-[min(15.5cqi,232px)] font-semibold text-white select-none whitespace-nowrap !leading-[0.84] tracking-[-0.055em] pb-[0.02em] [backface-visibility:hidden]"
               style={{
                 fontFamily: 'Inter, "Inter Fallback", var(--font-inter), sans-serif',
                 fontFeatureSettings: "'cv05' on, 'cv11' on",

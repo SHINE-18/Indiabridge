@@ -78,7 +78,7 @@ export function ArticleReaderModal({ article, onClose }: ArticleReaderModalProps
         {/* Footer */}
         <div className="mt-10 pt-6 border-t border-black/25 flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="font-mono text-xs text-ink-muted">
-            Published by Indiabridge Industrial Practice
+            Published by Base in India Industrial Practice
           </span>
           <Link
             href="/contact"

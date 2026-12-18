@@ -19,7 +19,7 @@ export function SolutionSection() {
                 We execute it.
               </h2>
               <p className="text-[18px] sm:text-[20px] text-white md:text-white/70 leading-[1.4] md:leading-relaxed max-w-3xl pl-0 lg:pl-28 mb-0 md:mb-8 lg:mb-10">
-                Indiabridge Capital Partners is a specialized India-entry and industrial execution firm for global
+                Base in India is a specialized India-entry and industrial execution firm for global
                 manufacturers. We operate at the intersection of strategy, engineering, and operations, acting as a single
                 accountable partner from boardroom intent to stable production. Where others stop at recommendations, we
                 stay until outcomes are delivered.

@@ -156,7 +156,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'test-1',
     quote:
-      'Indiabridge stayed accountable beyond plans and construction, until operations stabilised and performance became predictable. That level of ownership is rare.',
+      'Base in India stayed accountable beyond plans and construction, until operations stabilised and performance became predictable. That level of ownership is rare.',
     author: 'Michael Thornton',
     role: 'Chief Executive Officer',
     company: 'Global Precision Engineering',
@@ -165,7 +165,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'test-2',
     quote:
-      'Entering the Indian market without seasoned ground execution is a recipe for delays and cost inflation. Indiabridge navigated the regulatory, EPC, and localisation hurdles with rigorous operational discipline and on-schedule handover.',
+      'Entering the Indian market without seasoned ground execution is a recipe for delays and cost inflation. Base in India navigated the regulatory, EPC, and localisation hurdles with rigorous operational discipline and on-schedule handover.',
     author: 'Dr. Stefan Krause',
     role: 'VP Operations',
     company: 'European Industrial Systems',
@@ -176,25 +176,25 @@ export const TESTIMONIALS: TestimonialItem[] = [
 export const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-1',
-    question: 'What makes Indiabridge Capital Partners different from traditional advisors or EPC firms?',
+    question: 'What makes Base in India different from traditional advisors or EPC firms?',
     answer:
-      'Most advisors stop at strategy and most EPCs stop at construction. Indiabridge operates across strategy, engineering, and operations as one accountable partner. We stay involved from boardroom intent through stable production, taking ownership of project delivery rather than delivering detached recommendations.',
+      'Most advisors stop at strategy and most EPCs stop at construction. Base in India operates across strategy, engineering, and operations as one accountable partner. We stay involved from boardroom intent through stable production, taking ownership of project delivery rather than delivering detached recommendations.',
   },
   {
     id: 'faq-2',
-    question: 'Why do Indiabridge engagements extend beyond factory construction and commissioning?',
+    question: 'Why do Base in India engagements extend beyond factory construction and commissioning?',
     answer:
       'Because commissioning is not commercial success. Significant execution risk in India emerges during ramp-up and early operations. We provide hands-on leadership through pilot runs, quality stabilisation, and SOP institutionalisation until production is steady and predictable.',
   },
   {
     id: 'faq-3',
-    question: 'How does Indiabridge reduce execution and governance risk for boards and investors?',
+    question: 'How does Base in India reduce execution and governance risk for boards and investors?',
     answer:
       'We base decisions on real operating conditions, apply disciplined capital governance, and maintain clear ownership across engineering, PMCs, and contractors with board-ready reporting and transparent milestone verification.',
   },
   {
     id: 'faq-4',
-    question: 'When should a company engage Indiabridge in its India entry journey?',
+    question: 'When should a company engage Base in India in its India entry journey?',
     answer:
       'Ideally before capital is committed. Early engagement allows us to shape entry strategy, execution architecture, state incentives, and site selection to prevent costly missteps later.',
   },
@@ -214,7 +214,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     content: [
       'Most corporate post-mortems on India manufacturing failures focus on civil delays, land acquisition bottlenecks, or bureaucratic permit hold-ups. While those hurdles are real, industrial experience demonstrates that the single most critical vulnerability occurs after the building is erected and machines are turned on.',
       'When the EPC contractor and engineering consultants complete their punch list and demobilise, multinational companies frequently experience a challenging operational gap. The plant manager is new, the shift supervisors lack institutional product knowledge, and the local supply chain has not been rigorously stress-tested for volume quality consistency.',
-      "The solution is not more consulting reports; it is disciplined operational stabilisation. Indiabridge's Build-Operate-Transfer methodology bridges this exact gap by maintaining senior engineering governance on-site until Overall Equipment Effectiveness (OEE) targets and scrap rate thresholds are proven over consecutive operating quarters.",
+      "The solution is not more consulting reports; it is disciplined operational stabilisation. Base in India's Build-Operate-Transfer methodology bridges this exact gap by maintaining senior engineering governance on-site until Overall Equipment Effectiveness (OEE) targets and scrap rate thresholds are proven over consecutive operating quarters.",
     ],
   },
   {
@@ -336,7 +336,7 @@ export const CORE_PRINCIPLES: CorePrinciple[] = [
     number: '01',
     title: 'Single Accountability',
     description:
-      'No passing responsibility between consultants, civil PMCs, and machine vendors. Indiabridge stands accountable for project governance and delivery.',
+      'No passing responsibility between consultants, civil PMCs, and machine vendors. Base in India stands accountable for project governance and delivery.',
   },
   {
     number: '02',

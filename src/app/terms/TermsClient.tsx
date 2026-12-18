@@ -37,7 +37,7 @@ export function TermsClient() {
                   [DRAFT: For Legal Review Only]
                 </h2>
                 <p className="text-xs sm:text-sm text-[#44444e] leading-relaxed">
-                  These terms are provisional operational conditions prepared for Indiabridge Capital Partners. They outline the legal parameters regarding use of this website, intellectual property ownership, and advisory disclaimers. This text must be formally evaluated, adapted, and approved by qualified commercial solicitors before public enterprise deployment.
+                  These terms are provisional operational conditions prepared for Base in India. They outline the legal parameters regarding use of this website, intellectual property ownership, and advisory disclaimers. This text must be formally evaluated, adapted, and approved by qualified commercial solicitors before public enterprise deployment.
                 </p>
               </div>
             </div>
@@ -51,7 +51,7 @@ export function TermsClient() {
                 1. Acceptance of Terms
               </h2>
               <p>
-                By accessing, browsing, or using the website of Indiabridge Capital Partners (&ldquo;Indiabridge&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;), you acknowledge that you have read, understood, and agree to be bound by these Terms of Use and our accompanying{' '}
+                By accessing, browsing, or using the website of Base in India (&ldquo;we&rdquo;, &ldquo;us&rdquo;), you acknowledge that you have read, understood, and agree to be bound by these Terms of Use and our accompanying{' '}
                 <Link href="/privacy" className="text-[#111112] underline underline-offset-2 hover:text-black font-medium">
                   Privacy Policy
                 </Link>
@@ -68,7 +68,7 @@ export function TermsClient() {
                 The materials, perspectives, articles, and methodology frameworks published on this website are provided strictly for general informational and educational purposes for corporate executives, investors, and industrial operators.
               </p>
               <p>
-                Transmitting an enquiry through our contact forms or engaging in preliminary correspondence does not constitute or create a binding advisory, fiduciary, or legal relationship between you and Indiabridge. Formal advisory or project management engagements are established exclusively upon the mutual execution of a formal Master Services Agreement (MSA) or Statement of Work (SOW).
+                Transmitting an enquiry through our contact forms or engaging in preliminary correspondence does not constitute or create a binding advisory, fiduciary, or legal relationship between you and Base in India. Formal advisory or project management engagements are established exclusively upon the mutual execution of a formal Master Services Agreement (MSA) or Statement of Work (SOW).
               </p>
             </section>
 
@@ -81,7 +81,7 @@ export function TermsClient() {
                 Industrial project parameters in India, including state capital subsidies, Production Linked Incentives (PLI), industrial land allotments, power tariffs, environmental permissions (CTE/CTO/EC), and factory inspectorate approvals, are governed by statutory authorities and evolving governmental notifications.
               </p>
               <p>
-                While Indiabridge strives to ensure that published insights reflect verified ground realities, no representation or warranty (express or implied) is made as to the accuracy, completeness, or continuing applicability of statutory information. Clients must verify specific site parameters through project-specific due diligence.
+                While Base in India strives to ensure that published insights reflect verified ground realities, no representation or warranty (express or implied) is made as to the accuracy, completeness, or continuing applicability of statutory information. Clients must verify specific site parameters through project-specific due diligence.
               </p>
             </section>
 
@@ -91,10 +91,10 @@ export function TermsClient() {
                 4. Intellectual Property Rights
               </h2>
               <p>
-                All content, designs, graphics, wireframes, methodology structures, brand marks, and articles on this website are the proprietary intellectual property of Indiabridge Capital Partners and are protected under Indian and international copyright and trademark laws.
+                All content, designs, graphics, wireframes, methodology structures, brand marks, and articles on this website are the proprietary intellectual property of Base in India and are protected under Indian and international copyright and trademark laws.
               </p>
               <p>
-                You may not reproduce, modify, distribute, republish, or commercialise any portion of this material without prior express written permission from Indiabridge.
+                You may not reproduce, modify, distribute, republish, or commercialise any portion of this material without prior express written permission from Base in India.
               </p>
             </section>
 
@@ -104,7 +104,7 @@ export function TermsClient() {
                 5. Limitation of Liability
               </h2>
               <p>
-                To the fullest extent permitted by applicable law, Indiabridge Capital Partners, its partners, directors, employees, and advisors shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising out of:
+                To the fullest extent permitted by applicable law, Base in India, its partners, directors, employees, and advisors shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising out of:
               </p>
               <ul className="list-disc pl-6 space-y-2">
                 <li>Your access to, reliance upon, or inability to access this website;</li>

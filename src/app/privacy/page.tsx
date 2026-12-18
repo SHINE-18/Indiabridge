@@ -3,16 +3,16 @@ import { siteFacts } from '@/lib/constants';
 import PrivacyClient from '@/app/privacy/PrivacyClient';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Indiabridge Capital Partners',
+  title: 'Privacy Policy',
   description:
-    'Information on how Indiabridge Capital Partners processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
+    'Information on how Base in India processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
   alternates: {
     canonical: '/privacy',
   },
   openGraph: {
-    title: 'Privacy Policy | Indiabridge Capital Partners',
+    title: 'Privacy Policy | Base in India',
     description:
-      'Information on how Indiabridge Capital Partners processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
+      'Information on how Base in India processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
     url: `${siteFacts.urls.siteUrl}/privacy`,
     type: 'website',
     locale: 'en_IN',
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Privacy Policy | Indiabridge Capital Partners',
+    title: 'Privacy Policy | Base in India',
     description:
-      'Information on how Indiabridge Capital Partners processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
+      'Information on how Base in India processes and protects corporate enquiry details under the DPDP Act 2023 and UK GDPR.',
     images: [siteFacts.urls.ogImage],
   },
 };

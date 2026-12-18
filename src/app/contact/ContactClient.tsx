@@ -18,7 +18,7 @@ export default function ContactClient() {
           <div className="absolute inset-0 z-[1] overflow-hidden">
             <img
               src="/images/4.webp"
-              alt="Indiabridge Architecture and Industrial Consultancy Team"
+              alt="Base in India Architecture and Industrial Consultancy Team"
               width={1920}
               height={1080}
               loading="eager"
@@ -136,7 +136,7 @@ export default function ContactClient() {
                   <div className="relative w-52 sm:w-60 aspect-[3/4] rounded-2xl overflow-hidden shadow-sm border border-black/10 mb-6 bg-white">
                     <img
                       src="/images/contact-field-director.jpg"
-                      alt="Indiabridge Field Director and Project Engineers"
+                      alt="Base in India Field Director and Project Engineers"
                       width={240}
                       height={320}
                       loading="lazy"
